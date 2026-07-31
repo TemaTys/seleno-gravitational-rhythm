@@ -177,9 +177,7 @@ circular-shift, bootstrap, slice stability, placebo).
 
 ## Author
 
-**Artem Tysiatskii** — Independent researcher and software developer.
-ORCID: [0009-0006-1974-7894](https://orcid.org/0009-0006-1974-7894)
-Email: artem.tysiatskii@gmail.com
+**Artem Tysiatskii** (TemaTys) — Independent researcher and software developer. Website: [tysiatskii.com](https://tysiatskii.com) · ORCID: [0009-0006-1974-7894](https://orcid.org/0009-0006-1974-7894) · Email: artem.tysiatskii@gmail.com
 
 The author thanks the open-data programs of NYC, LA, Chicago,
 Philadelphia, and San Francisco for making this analysis possible.
