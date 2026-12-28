@@ -1,0 +1,60 @@
+{
+  "name": "la",
+  "fields": [
+    "DATE OCC",
+    "%m/%d/%Y",
+    "Crm Cd Desc",
+    "DR_NO",
+    "Date Rptd",
+    "TIME OCC",
+    "LA"
+  ],
+  "files": [
+    {
+      "name": "LA_Raw_2010_2019.csv",
+      "bytes": 539753733,
+      "rejected_lines": 0,
+      "reject_types": {},
+      "modified": 1772275970231598800,
+      "rows": 2133137,
+      "first": "2010-01-01",
+      "last": "2019-12-31",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 0,
+      "reported": 2133137,
+      "same_date": 1000382,
+      "report_before": 0,
+      "delay_over_30": 152006
+    },
+    {
+      "name": "LA_Raw_2020_plus.csv",
+      "bytes": 164601927,
+      "rejected_lines": 5,
+      "reject_types": {
+        "MISSING COLUMNS": 114
+      },
+      "modified": 1772268753247287800,
+      "rows": 643931,
+      "first": "2020-01-01",
+      "last": "2024-11-06",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 0,
+      "reported": 643931,
+      "same_date": 316132,
+      "report_before": 0,
+      "delay_over_30": 41126
+    }
+  ],
+  "read_only": true,
+  "repeat_id_rows": 57809,
+  "ids_on_multiple_dates": 0,
+  "ids_with_different_family_same_date": 0,
+  "rows_selected": 2719259,
+  "eligible_before_dedup": 2777068
+}

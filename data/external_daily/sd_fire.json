@@ -1,0 +1,14 @@
+{
+  "unit": "published rows by date_response; no call ID in public file, no inferred deduplication",
+  "first": "2021-01-01",
+  "last": "2025-12-30",
+  "days": 1821,
+  "rows_by_year": {
+    "2021": 171740,
+    "2022": 179825,
+    "2023": 182830,
+    "2024": 187484,
+    "2025": 185920
+  },
+  "days_missing": 4
+}

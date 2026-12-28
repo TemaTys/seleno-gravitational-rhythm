@@ -1,0 +1,79 @@
+{
+ "sleep_all": [
+  "insomnia",
+  "cant sleep",
+  "how to fall asleep",
+  "sleep problems"
+ ],
+ "sleep_dense": [
+  "insomnia"
+ ],
+ "fatigue_all": [
+  "fatigue",
+  "exhaustion",
+  "burnout",
+  "brain fog"
+ ],
+ "fatigue_dense": [
+  "fatigue"
+ ],
+ "low_drive_all": [
+  "apathy",
+  "empty inside",
+  "no motivation",
+  "dont want to do anything"
+ ],
+ "thoughts_all": [
+  "overthinking",
+  "anxiety",
+  "nervous",
+  "panic attack"
+ ],
+ "thoughts_dense": [
+  "anxiety",
+  "nervous",
+  "panic attack"
+ ],
+ "distress_all": [
+  "stress",
+  "depression",
+  "sadness",
+  "anxiety"
+ ],
+ "distress_dense": [
+  "stress",
+  "depression",
+  "anxiety"
+ ],
+ "attention_all": [
+  "adhd",
+  "focus",
+  "concentration",
+  "how to focus"
+ ],
+ "attention_dense": [
+  "adhd",
+  "focus",
+  "concentration"
+ ],
+ "practice_all": [
+  "meditation",
+  "guided meditation",
+  "manifestation"
+ ],
+ "practice_dense": [
+  "meditation"
+ ],
+ "price_all": [
+  "cheap",
+  "discount",
+  "coupon",
+  "best price"
+ ],
+ "price_dense": [
+  "cheap",
+  "discount",
+  "coupon",
+  "best price"
+ ]
+}

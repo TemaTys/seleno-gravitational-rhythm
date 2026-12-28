@@ -1,0 +1,38 @@
+{
+  "name": "nyc",
+  "fields": [
+    "CMPLNT_FR_DT",
+    "%m/%d/%Y",
+    "OFNS_DESC",
+    "CMPLNT_NUM",
+    "RPT_DT",
+    "CMPLNT_FR_TM",
+    "NYC"
+  ],
+  "files": [
+    {
+      "name": "NYC_Raw.csv",
+      "bytes": 2493722511,
+      "rejected_lines": 0,
+      "modified": 1772189041641584000,
+      "rows": 7328954,
+      "first": "1010-05-14",
+      "last": "2023-12-31",
+      "bad_date": 348,
+      "bad_id": 0,
+      "bad_hour": 31,
+      "unlabelled": 0,
+      "outside_selection": 0,
+      "reported": 7328954,
+      "same_date": 4781167,
+      "report_before": 13,
+      "delay_over_30": 332343
+    }
+  ],
+  "read_only": true,
+  "repeat_id_rows": 0,
+  "ids_on_multiple_dates": 0,
+  "ids_with_different_family_same_date": 0,
+  "rows_selected": 7327826,
+  "eligible_before_dedup": 7327826
+}

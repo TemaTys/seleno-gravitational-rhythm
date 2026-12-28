@@ -1,0 +1,140 @@
+keyword,group,n,first,last,zero,original_keep,cache,segments_ok,segments_bad,alt_days
+buy,sales_marketing,4182,2015-01-01,2026-06-13,0.000000,True,False,0,0,0
+sell,sales_marketing,4182,2015-01-01,2026-06-13,0.040650,True,False,0,0,0
+order,sales_marketing,4182,2015-01-01,2026-06-13,0.000000,True,False,0,0,0
+shop,sales_marketing,4182,2015-01-01,2026-06-13,0.040650,True,False,0,0,0
+shopping,sales_marketing,4182,2015-01-01,2026-06-13,0.040650,True,False,0,0,0
+price,sales_marketing,4184,2015-01-01,2026-06-15,0.000239,True,False,0,0,0
+prices,sales_marketing,4184,2015-01-01,2026-06-15,0.000239,True,False,0,0,0
+discount,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+deal,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+deals,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+coupon,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+promo code,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+sale,sales_marketing,4185,2015-01-01,2026-06-16,0.000239,True,True,17,0,4184
+clearance,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+delivery,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+shipping,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+free shipping,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+return,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+refund,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+exchange,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+payment,sales_marketing,4185,2015-01-01,2026-06-16,0.000000,True,True,17,0,4185
+checkout,sales_marketing,4186,2015-01-01,2026-06-17,0.095796,True,True,17,0,4185
+subscription,sales_marketing,4186,2015-01-01,2026-06-17,0.000239,True,True,17,0,4185
+invoice,sales_marketing,4186,2015-01-01,2026-06-17,0.011706,True,True,17,0,4186
+wholesale,sales_marketing,4186,2015-01-01,2026-06-17,0.000000,True,True,17,0,4186
+retail,sales_marketing,4186,2015-01-01,2026-06-17,0.000000,True,True,17,0,4186
+marketplace,sales_marketing,4187,2015-01-01,2026-06-18,0.000239,True,True,17,0,4186
+same day delivery,sales_marketing,4187,2015-01-01,2026-06-18,0.305469,True,True,17,0,4186
+last minute,sales_marketing,4187,2015-01-01,2026-06-18,0.001911,True,True,17,0,4186
+treat myself,sales_marketing,4187,2015-01-01,2026-06-18,0.994507,False,True,13,4,3250
+buy now,sales_marketing,4187,2015-01-01,2026-06-18,0.130404,True,True,17,0,4186
+compare prices,sales_marketing,4187,2015-01-01,2026-06-18,0.933365,False,True,17,0,4186
+cash back,sales_marketing,4187,2015-01-01,2026-06-18,0.049916,True,True,17,0,4186
+best price,sales_marketing,4187,2015-01-01,2026-06-18,0.000239,False,True,17,0,4186
+cheap,sales_marketing,4187,2015-01-01,2026-06-18,0.000239,True,True,17,0,4186
+offer,sales_marketing,4187,2015-01-01,2026-06-18,0.000239,True,True,17,0,4186
+sell online,sales_marketing,4187,2015-01-01,2026-06-18,0.112730,True,True,17,0,4187
+order online,sales_marketing,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+anxiety,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+depression,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+stress,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+adhd,stress_mental,4187,2015-01-01,2026-06-18,0.000239,True,True,17,0,4187
+burnout,stress_mental,4187,2015-01-01,2026-06-18,0.340578,True,True,17,0,4187
+insomnia,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+panic attack,stress_mental,4187,2015-01-01,2026-06-18,0.157153,True,True,17,0,4187
+panic attacks,stress_mental,4187,2015-01-01,2026-06-18,0.738715,True,True,17,0,4187
+cant sleep,stress_mental,4187,2015-01-01,2026-06-18,0.738954,True,True,17,0,4187
+heart palpitations,stress_mental,4187,2015-01-01,2026-06-18,0.429663,True,True,17,0,4187
+chest pain,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+brain fog,stress_mental,4187,2015-01-01,2026-06-18,0.723668,True,True,17,0,4187
+overthinking,stress_mental,4187,2015-01-01,2026-06-18,0.967757,False,True,17,0,4187
+fatigue,stress_mental,4187,2015-01-01,2026-06-18,0.000000,True,True,17,0,4187
+exhaustion,stress_mental,4187,2015-01-01,2026-06-18,0.678290,False,True,17,0,4187
+apathy,stress_mental,4187,2015-01-01,2026-06-18,0.831622,False,True,17,0,4187
+no motivation,stress_mental,4187,2015-01-01,2026-06-18,0.989491,False,True,12,5,3022
+dont want to do anything,stress_mental,4187,2015-01-01,2026-06-18,0.993790,False,True,10,7,2544
+empty inside,stress_mental,4187,2015-01-01,2026-06-18,0.992118,False,True,11,6,2773
+mood swings,stress_mental,4187,2015-01-01,2026-06-18,0.883210,False,True,17,0,4187
+sadness,stress_mental,4187,2015-01-01,2026-06-18,0.317411,False,True,17,0,4187
+loneliness,stress_mental,4187,2015-01-01,2026-06-18,0.709816,True,True,17,0,4187
+anger,stress_mental,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+aggression,stress_mental,4189,2015-01-01,2026-06-20,0.559799,True,True,17,0,4188
+irritability,stress_mental,4189,2015-01-01,2026-06-20,0.976844,False,True,16,1,3959
+anger management,stress_mental,4189,2015-01-01,2026-06-20,0.713058,True,True,17,0,4188
+divorce,stress_mental,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+breakup,stress_mental,4189,2015-01-01,2026-06-20,0.005968,True,True,17,0,4188
+nervous,stress_mental,4189,2015-01-01,2026-06-20,0.001194,True,True,17,0,4188
+how to calm down,stress_mental,4189,2015-01-01,2026-06-20,0.964431,False,True,17,0,4188
+how to fall asleep,stress_mental,4189,2015-01-01,2026-06-20,0.896157,False,True,17,0,4188
+sleep problems,stress_mental,4189,2015-01-01,2026-06-20,0.977560,False,True,16,1,3959
+stress relief,stress_mental,4189,2015-01-01,2026-06-20,0.889472,False,True,17,0,4188
+anti stress,stress_mental,4189,2015-01-01,2026-06-20,0.988541,False,True,17,0,4188
+therapy,stress_mental,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+emotional support,stress_mental,4189,2015-01-01,2026-06-20,0.457627,True,True,17,0,4188
+tinder,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+bumble,love_sex_social,4189,2015-01-01,2026-06-20,0.002626,True,True,17,0,4188
+grindr,love_sex_social,4189,2015-01-01,2026-06-20,0.214610,True,True,17,0,4188
+dating app,love_sex_social,4189,2015-01-01,2026-06-20,0.138697,True,True,17,0,4188
+dating apps,love_sex_social,4189,2015-01-01,2026-06-20,0.265935,True,True,17,0,4188
+hookup,love_sex_social,4189,2015-01-01,2026-06-20,0.063500,True,True,17,0,4188
+hookup near me,love_sex_social,4189,2015-01-01,2026-06-20,0.996419,False,True,9,8,2276
+sex,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+one night stand,love_sex_social,4189,2015-01-01,2026-06-20,0.960372,False,True,17,0,4188
+casual sex,love_sex_social,4189,2015-01-01,2026-06-20,0.983528,False,True,17,0,4188
+dating,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+online dating,love_sex_social,4189,2015-01-01,2026-06-20,0.615899,True,True,17,0,4188
+meet singles,love_sex_social,4189,2015-01-01,2026-06-20,0.991406,False,True,14,3,3481
+speed dating,love_sex_social,4189,2015-01-01,2026-06-20,0.920745,False,True,17,0,4188
+libido,love_sex_social,4189,2015-01-01,2026-06-20,0.206254,True,True,17,0,4188
+intimacy,love_sex_social,4189,2015-01-01,2026-06-20,0.627119,True,True,17,0,4188
+passion,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+affection,love_sex_social,4189,2015-01-01,2026-06-20,0.630938,True,True,17,0,4188
+massage near me,love_sex_social,4189,2015-01-01,2026-06-20,0.173311,True,True,17,0,4188
+couple massage,love_sex_social,4189,2015-01-01,2026-06-20,0.985915,False,True,16,1,3959
+flirting,love_sex_social,4189,2015-01-01,2026-06-20,0.714490,True,True,17,0,4188
+flirt,love_sex_social,4189,2015-01-01,2026-06-20,0.420864,True,True,17,0,4188
+party,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+parties near me,love_sex_social,4189,2015-01-01,2026-06-20,0.960134,False,True,17,0,4188
+bars near me,love_sex_social,4189,2015-01-01,2026-06-20,0.078539,True,True,17,0,4188
+club,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+nightlife,love_sex_social,4189,2015-01-01,2026-06-20,0.062306,True,True,17,0,4188
+things to do tonight,love_sex_social,4189,2015-01-01,2026-06-20,0.872762,False,True,17,0,4188
+events near me,love_sex_social,4189,2015-01-01,2026-06-20,0.255431,False,True,17,0,4188
+lonely,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+how to meet people,love_sex_social,4189,2015-01-01,2026-06-20,0.982573,False,True,15,2,3730
+first date,love_sex_social,4189,2015-01-01,2026-06-20,0.002626,True,True,17,0,4188
+date night,love_sex_social,4189,2015-01-01,2026-06-20,0.129386,True,True,17,0,4188
+kiss,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+cuddle,love_sex_social,4189,2015-01-01,2026-06-20,0.159704,True,True,17,0,4188
+romance,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+relationship,love_sex_social,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+meditation,meditation_selfwork,4189,2015-01-01,2026-06-20,0.000239,True,True,17,0,4188
+guided meditation,meditation_selfwork,4189,2015-01-01,2026-06-20,0.816424,False,True,17,0,4188
+meditation for sleep,meditation_selfwork,4189,2015-01-01,2026-06-20,0.986870,False,True,16,1,3959
+mindfulness,meditation_selfwork,4189,2015-01-01,2026-06-20,0.213177,True,True,17,0,4188
+breathing exercises,meditation_selfwork,4189,2015-01-01,2026-06-20,0.974934,False,True,16,1,3959
+breathwork,meditation_selfwork,4189,2015-01-01,2026-06-20,0.983767,False,True,12,5,2983
+yoga nidra,meditation_selfwork,4189,2015-01-01,2026-06-20,0.987348,False,True,16,1,3959
+hypnosis,meditation_selfwork,4189,2015-01-01,2026-06-20,0.074958,True,True,17,0,4188
+self improvement,meditation_selfwork,4189,2015-01-01,2026-06-20,0.985677,False,True,15,2,3710
+self development,meditation_selfwork,4189,2015-01-01,2026-06-20,0.975412,False,True,13,4,3232
+self esteem,meditation_selfwork,4189,2015-01-01,2026-06-20,0.491048,True,True,17,0,4188
+journaling,meditation_selfwork,4189,2015-01-01,2026-06-20,0.870614,False,True,17,0,4188
+gratitude journal,meditation_selfwork,4189,2015-01-01,2026-06-20,0.982812,False,True,15,2,3730
+morning routine,meditation_selfwork,4189,2015-01-01,2026-06-20,0.950107,False,True,17,0,4188
+habits,meditation_selfwork,4189,2015-01-01,2026-06-20,0.018859,True,True,17,0,4188
+productivity,meditation_selfwork,4189,2015-01-01,2026-06-20,0.212461,True,True,17,0,4188
+how to focus,meditation_selfwork,4189,2015-01-01,2026-06-20,0.365242,True,True,17,0,4188
+focus,meditation_selfwork,4189,2015-01-01,2026-06-20,0.000000,True,True,17,0,4189
+concentration,meditation_selfwork,4189,2015-01-01,2026-06-20,0.005252,True,True,17,0,4189
+emotional intelligence,meditation_selfwork,4189,2015-01-01,2026-06-20,0.783481,False,True,17,0,4189
+manifestation,meditation_selfwork,4189,2015-01-01,2026-06-20,0.636667,True,True,17,0,4189
+affirmations,meditation_selfwork,4189,2015-01-01,2026-06-20,0.448317,True,True,17,0,4189
+visualization,meditation_selfwork,4189,2015-01-01,2026-06-20,0.348293,True,True,17,0,4189
+spiritual awakening,meditation_selfwork,4189,2015-01-01,2026-06-20,0.988064,False,True,15,2,3691
+dopamine detox,meditation_selfwork,4189,2015-01-01,2026-06-20,0.994271,False,True,12,5,3004
+digital detox,meditation_selfwork,4189,2015-01-01,2026-06-20,0.993077,False,True,11,6,2775
+no phone,meditation_selfwork,4189,2015-01-01,2026-06-20,0.013846,True,True,17,0,4189
+relaxation techniques,meditation_selfwork,4189,2015-01-01,2026-06-20,0.992122,False,True,12,5,3024

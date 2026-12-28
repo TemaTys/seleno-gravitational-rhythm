@@ -1,0 +1,5 @@
+region,keyword,n,first,last,zero,mean_index,segments_ok,segments_bad,alt_days
+US-NY,intrusive thoughts,4189,2015-01-01,2026-06-20,0.951778,2.232297,13,4,3193
+US-NY,rumination,4189,2015-01-01,2026-06-20,0.981619,1.089661,10,7,2506
+US-NY,daytime sleepiness,4189,2015-01-01,2026-06-20,0.997852,0.165195,2,15,474
+US,intrusive thoughts,4189,2015-01-01,2026-06-20,0.077584,22.442722,17,0,4189

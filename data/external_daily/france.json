@@ -1,0 +1,200 @@
+{
+  "unit": "metropolitan BAAC collision, Num_Acc or Accident_Id; lum=1/5/(3,4), agg=2/1; yr,month,day are local",
+  "years": [
+    {
+      "year": 2005,
+      "read": 87026,
+      "duplicates": 0,
+      "overseas": 2501,
+      "invalid_hour": 0,
+      "metropolitan": 84525
+    },
+    {
+      "year": 2006,
+      "read": 82993,
+      "duplicates": 0,
+      "overseas": 2684,
+      "invalid_hour": 0,
+      "metropolitan": 80309
+    },
+    {
+      "year": 2007,
+      "read": 83850,
+      "duplicates": 0,
+      "overseas": 2578,
+      "invalid_hour": 0,
+      "metropolitan": 81272
+    },
+    {
+      "year": 2008,
+      "read": 76767,
+      "duplicates": 0,
+      "overseas": 2280,
+      "invalid_hour": 0,
+      "metropolitan": 74487
+    },
+    {
+      "year": 2009,
+      "read": 74409,
+      "duplicates": 0,
+      "overseas": 2094,
+      "invalid_hour": 0,
+      "metropolitan": 72315
+    },
+    {
+      "year": 2010,
+      "read": 69379,
+      "duplicates": 0,
+      "overseas": 2091,
+      "invalid_hour": 0,
+      "metropolitan": 67288
+    },
+    {
+      "year": 2011,
+      "read": 66974,
+      "duplicates": 0,
+      "overseas": 1950,
+      "invalid_hour": 0,
+      "metropolitan": 65024
+    },
+    {
+      "year": 2012,
+      "read": 62250,
+      "duplicates": 0,
+      "overseas": 1813,
+      "invalid_hour": 0,
+      "metropolitan": 60437
+    },
+    {
+      "year": 2013,
+      "read": 58397,
+      "duplicates": 0,
+      "overseas": 1585,
+      "invalid_hour": 0,
+      "metropolitan": 56812
+    },
+    {
+      "year": 2014,
+      "read": 59854,
+      "duplicates": 0,
+      "overseas": 1663,
+      "invalid_hour": 0,
+      "metropolitan": 58191
+    },
+    {
+      "year": 2015,
+      "read": 58654,
+      "duplicates": 0,
+      "overseas": 2051,
+      "invalid_hour": 0,
+      "metropolitan": 56603
+    },
+    {
+      "year": 2016,
+      "read": 59432,
+      "duplicates": 0,
+      "overseas": 1910,
+      "invalid_hour": 0,
+      "metropolitan": 57522
+    },
+    {
+      "year": 2017,
+      "read": 60701,
+      "duplicates": 0,
+      "overseas": 2088,
+      "invalid_hour": 0,
+      "metropolitan": 58613
+    },
+    {
+      "year": 2018,
+      "read": 57783,
+      "duplicates": 0,
+      "overseas": 2017,
+      "invalid_hour": 0,
+      "metropolitan": 55766
+    },
+    {
+      "year": 2019,
+      "read": 58840,
+      "duplicates": 0,
+      "overseas": 2824,
+      "invalid_hour": 0,
+      "metropolitan": 56016
+    },
+    {
+      "year": 2020,
+      "read": 47744,
+      "duplicates": 0,
+      "overseas": 2623,
+      "invalid_hour": 0,
+      "metropolitan": 45121
+    },
+    {
+      "year": 2021,
+      "read": 56518,
+      "duplicates": 0,
+      "overseas": 2978,
+      "invalid_hour": 0,
+      "metropolitan": 53540
+    },
+    {
+      "year": 2022,
+      "read": 55302,
+      "duplicates": 0,
+      "overseas": 2922,
+      "invalid_hour": 0,
+      "metropolitan": 52380
+    },
+    {
+      "year": 2023,
+      "read": 54822,
+      "duplicates": 0,
+      "overseas": 3181,
+      "invalid_hour": 0,
+      "metropolitan": 51641
+    },
+    {
+      "year": 2024,
+      "read": 54402,
+      "duplicates": 0,
+      "overseas": 3344,
+      "invalid_hour": 0,
+      "metropolitan": 51058
+    },
+    {
+      "year": 2025,
+      "read": 55093,
+      "duplicates": 0,
+      "overseas": 3256,
+      "invalid_hour": 0,
+      "metropolitan": 51837
+    }
+  ],
+  "first": "2005-01-01",
+  "last": "2025-12-31",
+  "days": 7670,
+  "rows_by_year": {
+    "2005": 84525,
+    "2006": 80309,
+    "2007": 81272,
+    "2008": 74487,
+    "2009": 72315,
+    "2010": 67288,
+    "2011": 65024,
+    "2012": 60437,
+    "2013": 56812,
+    "2014": 58191,
+    "2015": 56603,
+    "2016": 57522,
+    "2017": 58613,
+    "2018": 55766,
+    "2019": 56016,
+    "2020": 45121,
+    "2021": 53540,
+    "2022": 52380,
+    "2023": 51641,
+    "2024": 51058,
+    "2025": 51837
+  },
+  "days_missing": 0
+}

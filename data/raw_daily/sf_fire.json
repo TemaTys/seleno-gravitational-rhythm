@@ -1,0 +1,38 @@
+{
+  "name": "sf_fire",
+  "fields": [
+    "Call Date",
+    "%m/%d/%Y",
+    "Call Type",
+    "Call Number",
+    "",
+    "Received DtTm",
+    ""
+  ],
+  "files": [
+    {
+      "name": "Fire_Department_and_Emergency_Medical_Services_Dispatched_Calls_for_Service_20260305.csv",
+      "bytes": 3527993566,
+      "rejected_lines": 0,
+      "modified": 1772740110701895200,
+      "rows": 7244753,
+      "first": "2000-04-12",
+      "last": "2026-03-05",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 0,
+      "reported": 0,
+      "same_date": 0,
+      "report_before": 0,
+      "delay_over_30": 0
+    }
+  ],
+  "read_only": true,
+  "repeat_id_rows": 3881961,
+  "ids_on_multiple_dates": 0,
+  "ids_with_different_family_same_date": 0,
+  "rows_selected": 3362792,
+  "eligible_before_dedup": 7244753
+}

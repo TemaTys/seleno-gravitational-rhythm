@@ -1,0 +1,38 @@
+{
+  "name": "sf",
+  "fields": [
+    "Date",
+    "%m/%d/%Y",
+    "Category",
+    "PdId",
+    "",
+    "Time",
+    "SF"
+  ],
+  "files": [
+    {
+      "name": "SF_base_historical.csv",
+      "bytes": 565945536,
+      "rejected_lines": 0,
+      "modified": 1772875479002330800,
+      "rows": 2071736,
+      "first": "2003-01-01",
+      "last": "2018-05-15",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 0,
+      "reported": 0,
+      "same_date": 0,
+      "report_before": 0,
+      "delay_over_30": 0
+    }
+  ],
+  "read_only": true,
+  "repeat_id_rows": 0,
+  "ids_on_multiple_dates": 0,
+  "ids_with_different_family_same_date": 0,
+  "rows_selected": 2071736,
+  "eligible_before_dedup": 2071736
+}

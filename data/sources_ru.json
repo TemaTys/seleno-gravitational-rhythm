@@ -1,0 +1,393 @@
+{
+ "chicago": {
+  "title": "Чикаго",
+  "date_field": "date",
+  "note": "Дата происшествия, иногда оценочная. Номер дела + день.",
+  "metadata": [
+   "https://data.cityofchicago.org/api/views/ijzp-q8t2"
+  ]
+ },
+ "la": {
+  "title": "Лос-Анджелес",
+  "date_field": "DATE OCC",
+  "note": "Дата события, не Date Rptd. Час из TIME OCC. В источнике описан прежде всего формат поля.",
+  "metadata": [
+   "https://data.lacity.org/api/views/63jg-8b9z",
+   "https://data.lacity.org/api/views/2nrs-mtv8"
+  ]
+ },
+ "nyc": {
+  "title": "Нью-Йорк, жалобы NYPD",
+  "date_field": "CMPLNT_FR_DT",
+  "note": "Начало возможного интервала, не RPT_DT.",
+  "metadata": [
+   "https://data.cityofnewyork.us/api/views/qgea-i56i"
+  ]
+ },
+ "philly": {
+  "title": "Филадельфия",
+  "date_field": "dispatch_date",
+  "note": "Дата диспетчеризации, а не точный момент правонарушения. Час из dispatch_time.",
+  "metadata": [
+   "https://opendataphilly.org/datasets/crime-incidents/"
+  ]
+ },
+ "sf": {
+  "title": "Сан-Франциско, история",
+  "date_field": "Date",
+  "note": "Строки нарушений по PdId. Старая схема; в расчёте до конца 2017.",
+  "metadata": [
+   "https://data.sf.gov/api/views/tmnf-yvry"
+  ]
+ },
+ "nyc911": {
+  "title": "Нью-Йорк, 911",
+  "date_field": "INCIDENT_DATE",
+  "note": "Дата инцидента, не дата создания. Один ID за день после фильтра служебных категорий.",
+  "metadata": [
+   "https://data.cityofnewyork.us/api/views/d6zx-ckhd",
+   "https://data.cityofnewyork.us/api/views/n2zq-pubd"
+  ]
+ },
+ "nycems": {
+  "title": "Нью-Йорк, EMS",
+  "date_field": "INCIDENT_DATETIME",
+  "note": "Момент диспетчерского инцидента, классификация FINAL_CALL_TYPE. Не момент появления симптомов.",
+  "metadata": [
+   "https://data.cityofnewyork.us/api/views/76xm-jjuj"
+  ]
+ },
+ "seattle": {
+  "title": "Сиэтл",
+  "date_field": "offense_date",
+  "note": "Дата начала правонарушения; если отсутствует: дата начала события.",
+  "metadata": [
+   "https://data.seattle.gov/api/views/tazs-3rd5"
+  ]
+ },
+ "austin": {
+  "title": "Остин",
+  "date_field": "occ_date",
+  "note": "Дата совершения инцидента.",
+  "metadata": [
+   "https://data.austintexas.gov/api/views/fdj4-gpfu"
+  ]
+ },
+ "buffalo": {
+  "title": "Буффало",
+  "date_field": "incident_datetime",
+  "note": "Дата и время преступного инцидента.",
+  "metadata": [
+   "https://data.buffalony.gov/api/views/d6g9-xbgu"
+  ]
+ },
+ "sf2018": {
+  "title": "Сан-Франциско с 2018",
+  "date_field": "incident_date",
+  "note": "Ряд инцидентов новой схемы, без дополнений. Не склеен с историей.",
+  "metadata": [
+   "https://data.sf.gov/api/views/wg3w-h783"
+  ]
+ },
+ "batonrouge": {
+  "title": "Батон-Руж",
+  "date_field": "offense_date",
+  "note": "Дата совершения преступления.",
+  "metadata": [
+   "https://data.brla.gov/api/views/fabb-cnnu"
+  ]
+ },
+ "montgomery": {
+  "title": "Округ Монтгомери",
+  "date_field": "start_date",
+  "note": "Дата и время начала периода происшествия.",
+  "metadata": [
+   "https://data.montgomerycountymd.gov/api/views/icn6-v9z3"
+  ]
+ },
+ "cincinnati": {
+  "title": "Цинциннати",
+  "date_field": "eventdate",
+  "note": "Дата и время совершения правонарушения.",
+  "metadata": [
+   "https://data.cincinnati-oh.gov/api/views/t9kw-3jfx"
+  ]
+ },
+ "princegeorges": {
+  "title": "Округ Принс-Джорджес",
+  "date_field": "date",
+  "note": "Описание не уточняет смысл поля даты.",
+  "metadata": [
+   "https://data.princegeorgescountymd.gov/api/views/wb4e-w4nf",
+   "https://data.princegeorgescountymd.gov/api/views/xjru-idbe"
+  ]
+ },
+ "norfolk": {
+  "title": "Норфолк",
+  "date_field": "date_occu",
+  "note": "Дата совершения инцидента.",
+  "metadata": [
+   "https://data.norfolk.gov/api/views/r7bn-2egr"
+  ]
+ },
+ "cosprings": {
+  "title": "Колорадо-Спрингс",
+  "date_field": "occurredfromdate",
+  "note": "Дата, когда правонарушение впервые началось.",
+  "metadata": [
+   "https://policedata.coloradosprings.gov/api/views/bc88-hemr"
+  ]
+ },
+ "kansascity": {
+  "title": "Канзас-Сити",
+  "date_field": "from_date",
+  "note": "Самая ранняя возможная дата инцидента; при диапазоне задаёт его начало.",
+  "metadata": [
+   "https://data.kcmo.org/api/views/kbzx-7ehe",
+   "https://data.kcmo.org/api/views/wbz8-pdv7",
+   "https://data.kcmo.org/api/views/98is-shjt",
+   "https://data.kcmo.org/api/views/dmjw-d28i",
+   "https://data.kcmo.org/api/views/pxaa-ahcm",
+   "https://data.kcmo.org/api/views/vsgj-uufz",
+   "https://data.kcmo.org/api/views/w795-ffu6",
+   "https://data.kcmo.org/api/views/x39y-7d3m",
+   "https://data.kcmo.org/api/views/bfyq-5nh6",
+   "https://data.kcmo.org/api/views/isbe-v4d8",
+   "https://data.kcmo.org/api/views/dmnp-9ajg",
+   "https://data.kcmo.org/api/views/f7wj-ckmw"
+  ]
+ },
+ "nola_crime": {
+  "title": "Новый Орлеан",
+  "date_field": "occurred_date_time",
+  "note": "Поле начала события по запросу; публикация частями, возможен повтор между годовыми срезами.",
+  "metadata": [
+   "https://data.nola.gov/api/views/s25y-s63t",
+   "https://data.nola.gov/api/views/t596-ginn",
+   "https://data.nola.gov/api/views/x7yt-gfg9",
+   "https://data.nola.gov/api/views/je4t-6qub",
+   "https://data.nola.gov/api/views/6mst-xjhm",
+   "https://data.nola.gov/api/views/9ctg-u58a",
+   "https://data.nola.gov/api/views/4gc2-25he",
+   "https://data.nola.gov/api/views/qtcu-97s9",
+   "https://data.nola.gov/api/views/3m97-9vtw",
+   "https://data.nola.gov/api/views/mm32-zkg7",
+   "https://data.nola.gov/api/views/hjbe-qzaz",
+   "https://data.nola.gov/api/views/6pqh-bfxa",
+   "https://data.nola.gov/api/views/9wdb-bznc",
+   "https://data.nola.gov/api/views/j3gz-62a2",
+   "https://data.nola.gov/api/views/c5iy-ew8n",
+   "https://data.nola.gov/api/views/agqi-9adb"
+  ]
+ },
+ "dallas": {
+  "title": "Даллас",
+  "date_field": "date1",
+  "note": "Первая дата совершения инцидента; возможен период из нескольких дат.",
+  "metadata": [
+   "https://www.dallasopendata.com/api/views/qv6i-rri7"
+  ]
+ },
+ "oakland": {
+  "title": "Окленд",
+  "date_field": "datetime",
+  "note": "Описание не уточняет смысл поля даты.",
+  "metadata": [
+   "https://data.oaklandca.gov/api/views/ppgh-7dqv"
+  ]
+ },
+ "seattle_fire": {
+  "title": "Сиэтл, пожарные",
+  "date_field": "datetime",
+  "note": "Дата и время вызова.",
+  "metadata": [
+   "https://data.seattle.gov/api/views/kzjm-xkqj"
+  ]
+ },
+ "seattle_911": {
+  "title": "Сиэтл, полиция",
+  "date_field": "cad_event_original_time_queued",
+  "note": "Время создания или первоначального получения события в системе CAD.",
+  "metadata": [
+   "https://data.seattle.gov/api/views/33kz-ixgy"
+  ]
+ },
+ "sf_fire": {
+  "title": "Сан-Франциско, Fire/EMS",
+  "date_field": "call_date",
+  "note": "Дата приёма звонка. Число вызовов, а не выездов бригад.",
+  "metadata": [
+   "https://data.sf.gov/api/views/nuek-vuh3"
+  ]
+ },
+ "fdny": {
+  "title": "Нью-Йорк, FDNY",
+  "date_field": "incident_datetime",
+  "note": "Пожарные инциденты. Поле времени инцидента в диспетчерском реестре.",
+  "metadata": [
+   "https://data.cityofnewyork.us/api/views/8m42-w767"
+  ]
+ },
+ "nola_911": {
+  "title": "Новый Орлеан",
+  "date_field": "timecreate",
+  "note": "Создание диспетчерской записи; только не инициированные самой службой.",
+  "metadata": [
+   "https://data.nola.gov/api/views/jsyu-nz5r",
+   "https://data.nola.gov/api/views/w68y-xmk6",
+   "https://data.nola.gov/api/views/wgrp-d3ma",
+   "https://data.nola.gov/api/views/bqmt-f3jk",
+   "https://data.nola.gov/api/views/9san-ivhk",
+   "https://data.nola.gov/api/views/qf6q-pp4b",
+   "https://data.nola.gov/api/views/hp7u-i9hf",
+   "https://data.nola.gov/api/views/3pha-hum9",
+   "https://data.nola.gov/api/views/nci8-thrr",
+   "https://data.nola.gov/api/views/pc5d-tvaw",
+   "https://data.nola.gov/api/views/2zcj-b6ts",
+   "https://data.nola.gov/api/views/4xwx-sfte",
+   "https://data.nola.gov/api/views/es9j-6y5d"
+  ]
+ },
+ "cincy_911": {
+  "title": "Цинциннати",
+  "date_field": "calldatetime",
+  "note": "Дата и/или время получения вызова.",
+  "metadata": [
+   "https://data.cincinnati-oh.gov/api/views/y8vb-stgi"
+  ]
+ },
+ "mont_911": {
+  "title": "Округ Монтгомери",
+  "date_field": "start_time",
+  "note": "Дата и время регистрации вызова инцидента.",
+  "metadata": [
+   "https://data.montgomerycountymd.gov/api/views/98cc-bc7d"
+  ]
+ },
+ "lapd_911": {
+  "title": "Лос-Анджелес, LAPD",
+  "date_field": "dispatch_date",
+  "note": "Дата диспетчеризации. Категории объединены из годовых выгрузок.",
+  "metadata": [
+   "https://data.lacity.org/api/views/iy4q-t9vr",
+   "https://data.lacity.org/api/views/4tmc-7r6g",
+   "https://data.lacity.org/api/views/i7pm-cnmm",
+   "https://data.lacity.org/api/views/urhh-yf63",
+   "https://data.lacity.org/api/views/mgue-vbsx",
+   "https://data.lacity.org/api/views/tss8-455b",
+   "https://data.lacity.org/api/views/xwgr-xw5q",
+   "https://data.lacity.org/api/views/ryvm-a59m",
+   "https://data.lacity.org/api/views/nayp-w2tw",
+   "https://data.lacity.org/api/views/r4ka-x5je",
+   "https://data.lacity.org/api/views/84iq-i2r6",
+   "https://data.lacity.org/api/views/cibt-wiru",
+   "https://data.lacity.org/api/views/u6ri-98iw",
+   "https://data.lacity.org/api/views/uq7m-rynj",
+   "https://data.lacity.org/api/views/xjgu-z4ju"
+  ]
+ },
+ "nyc_crash": {
+  "title": "Нью-Йорк",
+  "date_field": "crash_date",
+  "note": "Дата ДТП. С травмами: number_of_persons_injured > 0.",
+  "metadata": [
+   "https://data.cityofnewyork.us/api/views/h9gi-nx95"
+  ]
+ },
+ "chicago_crash": {
+  "title": "Чикаго",
+  "date_field": "crash_date",
+  "note": "Дата ДТП по записи сотрудника. С травмами: injuries_total > 0.",
+  "metadata": [
+   "https://data.cityofchicago.org/api/views/85ca-t3if"
+  ]
+ },
+ "cincy_crash": {
+  "title": "Цинциннати",
+  "date_field": "eventdate",
+  "note": "Дата события. Показатели кроме «только ущерб» объединены; возможны неопределённые коды.",
+  "metadata": [
+   "https://data.cincinnati-oh.gov/api/views/7iz8-ecuw"
+  ]
+ },
+ "austin_crash": {
+  "title": "Остин",
+  "date_field": "crash_timestamp_ct",
+  "note": "Местное время ДТП. Включены раненые или погибшие.",
+  "metadata": [
+   "https://data.austintexas.gov/api/views/y2wy-tgr5"
+  ]
+ },
+ "mont_crash": {
+  "title": "Округ Монтгомери",
+  "date_field": "crash_date_time",
+  "note": "Дата ДТП. Всё кроме Property Damage Crash в группе травм.",
+  "metadata": [
+   "https://data.montgomerycountymd.gov/api/views/bhju-22kf"
+  ]
+ },
+ "br_crash": {
+  "title": "Батон-Руж",
+  "date_field": "crash_date",
+  "note": "Дата ДТП; признак INJURY = X. В сводке травм не проходит старый порог потока.",
+  "metadata": [
+   "https://data.brla.gov/api/views/2tu5-7kif"
+  ]
+ },
+ "la_crash": {
+  "title": "Лос-Анджелес",
+  "date_field": "date_occ",
+  "note": "Дата по DATE_OCC. Категория травм отсутствует. Только общий поток.",
+  "metadata": [
+   "https://data.lacity.org/api/views/d5tf-ez2w"
+  ]
+ },
+ "toronto": {
+  "title": "Торонто, MCI",
+  "date_field": "OCC_YEAR + OCC_DOY",
+  "note": "Пять категорий Major Crime Indicators. Нападения; для имущества взлом и крупная кража. Не включён в H7a.",
+  "metadata": [
+   "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0"
+  ]
+ },
+ "boston": {
+  "title": "Бостон, BPD",
+  "date_field": "OCCURRED_ON_DATE",
+  "note": "Инцидент × время × код. Весь поток полицейских записей шире подтверждённых преступлений.",
+  "metadata": [
+   "https://data.boston.gov/dataset/6220d948-eae2-4e4b-8723-2dc8e67722a3/resource/b973d8cb-eeb2-4e7e-99da-c92938efc9c0"
+  ]
+ },
+ "sandiego": {
+  "title": "Сан-Диего, NIBRS",
+  "date_field": "occured_on",
+  "note": "Дата деяния, не утверждения. 09A/13A/13B; для имущества 220, 23A–H, 290.",
+  "metadata": [
+   "https://data.sandiego.gov/datasets/police-nibrs/"
+  ]
+ },
+ "sd_fire": {
+  "title": "Сан-Диего, Fire/EMS",
+  "date_field": "date_response",
+  "note": "Дата реагирования. В файле нет идентификатора вызова. Только проверка чувствительности.",
+  "metadata": [
+   "https://data.sandiego.gov/datasets/fire-ems-incidents/"
+  ]
+ },
+ "france": {
+  "title": "Франция, BAAC",
+  "date_field": "an + mois + jour",
+  "note": "ДТП с пострадавшими, метрополия, одно на Num_Acc или Accident_Id. Разделитель в 2009 г. табуляция.",
+  "metadata": [
+   "https://www.data.gouv.fr/datasets/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025"
+  ]
+ },
+ "britain": {
+  "title": "Великобритания, STATS19",
+  "date_field": "date",
+  "note": "ДТП с пострадавшими, одно на collision_index. До 1994 нет классификации город/село.",
+  "metadata": [
+   "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data"
+  ]
+ }
+}

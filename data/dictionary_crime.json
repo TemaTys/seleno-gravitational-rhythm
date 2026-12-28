@@ -1,0 +1,265 @@
+{
+ "AGGRESSION_TOTAL": {
+  "Chicago": [
+   "ASSAULT",
+   "BATTERY",
+   "HOMICIDE"
+  ],
+  "Philly": [
+   "Aggravated Assault Firearm",
+   "Aggravated Assault No Firearm",
+   "Homicide - Criminal"
+  ],
+  "NYC": [
+   "FELONY ASSAULT",
+   "ASSAULT 3 & RELATED OFFENSES",
+   "MURDER & NON-NEGL. MANSLAUGHTER"
+  ],
+  "LA": [
+   "ASSAULT WITH DEADLY WEAPON AGGRAVATED ASSAULT",
+   "BATTERY - SIMPLE ASSAULT",
+   "CRIMINAL HOMICIDE"
+  ],
+  "SF": [
+   "ASSAULT"
+  ]
+ },
+ "SEXUAL_ASSAULT_CORE": {
+  "Chicago": [
+   "CRIM SEXUAL ASSAULT"
+  ],
+  "Philly": [
+   "Rape"
+  ],
+  "NYC": [
+   "RAPE"
+  ],
+  "LA": [
+   "RAPE FORCIBLE"
+  ],
+  "SF": [
+   "SEX OFFENSES FORCIBLE"
+  ]
+ },
+ "LIBIDO_BROAD": {
+  "Chicago": [
+   "CRIM SEXUAL ASSAULT",
+   "SEX OFFENSE"
+  ],
+  "Philly": [
+   "Rape",
+   "Other Sex Offenses (Not Commercialized)"
+  ],
+  "NYC": [
+   "RAPE",
+   "SEX CRIMES"
+  ],
+  "LA": [
+   "RAPE FORCIBLE",
+   "RAPE ATTEMPTED",
+   "BATTERY WITH SEXUAL CONTACT",
+   "ORAL COPULATION",
+   "SEXUAL PENETRATION W/FOREIGN OBJECT"
+  ],
+  "SF": [
+   "SEX OFFENSES FORCIBLE"
+  ]
+ },
+ "PROSTITUTION_PROXY": {
+  "Philly": [
+   "Prostitution and Commercialized Vice"
+  ],
+  "SF": [
+   "PROSTITUTION"
+  ],
+  "NYC": [
+   "PROSTITUTION & RELATED OFFENSES"
+  ]
+ },
+ "NARCOTICS": {
+  "Chicago": [
+   "NARCOTICS"
+  ],
+  "Philly": [
+   "Narcotic / Drug Law Violations"
+  ],
+  "NYC": [
+   "DANGEROUS DRUGS"
+  ],
+  "SF": [
+   "DRUG/NARCOTIC"
+  ]
+ },
+ "PROPERTY_CRIME": {
+  "Chicago": [
+   "THEFT",
+   "BURGLARY",
+   "CRIMINAL DAMAGE"
+  ],
+  "Philly": [
+   "Thefts",
+   "Burglary Residential",
+   "Burglary Non-Residential",
+   "Vandalism/Criminal Mischief",
+   "Theft from Vehicle"
+  ],
+  "NYC": [
+   "PETIT LARCENY",
+   "GRAND LARCENY",
+   "BURGLARY",
+   "CRIMINAL MISCHIEF & RELATED OF"
+  ],
+  "LA": [
+   "THEFT PLAIN - PETTY ($950 & UNDER)",
+   "THEFT-GRAND ($950.01 & OVER)EXCPTGUNSFOWLLIVESTKPROD",
+   "SHOPLIFTING - PETTY THEFT ($950 & UNDER)",
+   "BURGLARY",
+   "BURGLARY FROM VEHICLE",
+   "VANDALISM - FELONY ($400 & OVER ALL CHURCH VANDALISMS)",
+   "VANDALISM - MISDEAMEANOR ($399 OR UNDER)"
+  ],
+  "SF": [
+   "LARCENY/THEFT",
+   "BURGLARY",
+   "VANDALISM"
+  ]
+ },
+ "WEAPONS_STRESS": {
+  "Chicago": [
+   "WEAPONS VIOLATION"
+  ],
+  "Philly": [
+   "Weapon Violations"
+  ],
+  "NYC": [
+   "DANGEROUS WEAPONS"
+  ],
+  "LA": [
+   "BRANDISH WEAPON"
+  ],
+  "SF": [
+   "WEAPON LAWS"
+  ]
+ },
+ "DUI_EXTENDED": {
+  "Philly": [
+   "DRIVING UNDER THE INFLUENCE"
+  ],
+  "NYC": [
+   "INTOXICATED & IMPAIRED DRIVING"
+  ],
+  "SF": [
+   "DRIVING UNDER THE INFLUENCE"
+  ]
+ },
+ "DISORDERLY_PUBLIC": {
+  "Philly": [
+   "Disorderly Conduct"
+  ],
+  "SF": [
+   "DISORDERLY CONDUCT"
+  ]
+ },
+ "PURE_BURGLARY": {
+  "Chicago": [
+   "BURGLARY"
+  ],
+  "Philly": [
+   "Burglary Residential"
+  ],
+  "NYC": [
+   "BURGLARY"
+  ],
+  "LA": [
+   "BURGLARY"
+  ],
+  "SF": [
+   "BURGLARY"
+  ]
+ },
+ "PURE_THEFT": {
+  "Chicago": [
+   "THEFT"
+  ],
+  "Philly": [
+   "Thefts"
+  ],
+  "NYC": [
+   "PETIT LARCENY"
+  ],
+  "LA": [
+   "THEFT PLAIN - PETTY ($950 & UNDER)"
+  ],
+  "SF": [
+   "LARCENY/THEFT"
+  ]
+ },
+ "PURE_VEHICLE_THEFT": {
+  "Chicago": [
+   "MOTOR VEHICLE THEFT"
+  ],
+  "Philly": [
+   "Motor Vehicle Theft"
+  ],
+  "NYC": [
+   "GRAND LARCENY OF MOTOR VEHICLE"
+  ],
+  "LA": [
+   "VEHICLE - STOLEN"
+  ],
+  "SF": [
+   "VEHICLE THEFT"
+  ]
+ },
+ "PURE_ASSAULT": {
+  "Chicago": [
+   "BATTERY"
+  ],
+  "Philly": [
+   "Aggravated Assault No Firearm"
+  ],
+  "NYC": [
+   "ASSAULT 3 & RELATED OFFENSES"
+  ],
+  "LA": [
+   "BATTERY - SIMPLE ASSAULT"
+  ],
+  "SF": [
+   "ASSAULT"
+  ]
+ },
+ "PURE_VANDALISM": {
+  "Chicago": [
+   "CRIMINAL DAMAGE"
+  ],
+  "Philly": [
+   "Vandalism/Criminal Mischief"
+  ],
+  "NYC": [
+   "CRIMINAL MISCHIEF & RELATED OF"
+  ],
+  "LA": [
+   "VANDALISM - FELONY ($400 & OVER ALL CHURCH VANDALISMS)"
+  ],
+  "SF": [
+   "VANDALISM"
+  ]
+ },
+ "PURE_ROBBERY": {
+  "Chicago": [
+   "ROBBERY"
+  ],
+  "Philly": [
+   "Robbery No Firearm"
+  ],
+  "NYC": [
+   "ROBBERY"
+  ],
+  "LA": [
+   "ROBBERY"
+  ],
+  "SF": [
+   "ROBBERY"
+  ]
+ }
+}

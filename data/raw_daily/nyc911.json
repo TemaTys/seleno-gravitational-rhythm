@@ -1,0 +1,58 @@
+{
+  "name": "nyc911",
+  "fields": [
+    "INCIDENT_DATE",
+    "%m/%d/%Y",
+    "TYP_DESC",
+    "CAD_EVNT_ID",
+    "CREATE_DATE",
+    "INCIDENT_TIME",
+    ""
+  ],
+  "files": [
+    {
+      "name": "NYPD_Calls_for_Service__Historic_.csv",
+      "bytes": 14134447933,
+      "rejected_lines": 0,
+      "reject_types": {},
+      "modified": 1772419455576066200,
+      "rows": 47854059,
+      "first": "2018-01-01",
+      "last": "2024-12-31",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 18467073,
+      "reported": 47854059,
+      "same_date": 47847565,
+      "report_before": 0,
+      "delay_over_30": 0
+    },
+    {
+      "name": "NYPD_Calls_for_Service__Year_to_Date_.csv",
+      "bytes": 1728826003,
+      "rejected_lines": 0,
+      "reject_types": {},
+      "modified": 1772409461110186000,
+      "rows": 7038863,
+      "first": "2024-12-31",
+      "last": "2025-12-31",
+      "bad_date": 0,
+      "bad_id": 0,
+      "bad_hour": 0,
+      "unlabelled": 0,
+      "outside_selection": 2605749,
+      "reported": 7038863,
+      "same_date": 7038143,
+      "report_before": 0,
+      "delay_over_30": 0
+    }
+  ],
+  "read_only": true,
+  "repeat_id_rows": 1791742,
+  "ids_on_multiple_dates": 0,
+  "ids_with_different_family_same_date": 1083,
+  "rows_selected": 32041035,
+  "eligible_before_dedup": 33820100
+}

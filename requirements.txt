@@ -1,5 +1,7 @@
+# Offline analysis on Python 3.10, using the supplied daily tables and cached calendars
 numpy==2.2.4
 pandas==2.2.3
 scipy==1.15.2
-statsmodels==0.14.6
-skyfield==1.53
+matplotlib==3.10.1
+tzdata==2025.2
+# Optional source rebuild only: skyfield 1.53, duckdb 1.4.3, requests 2.32.5

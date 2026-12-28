@@ -1,0 +1,16 @@
+{
+  "unit": "nibrs_uniq / occured_on, not approved_on",
+  "property": "220 23A-H 290",
+  "violent": "09A 13A 13B",
+  "first": "2021-01-01",
+  "last": "2025-12-31",
+  "days": 1826,
+  "rows_by_year": {
+    "2021": 86787,
+    "2022": 81413,
+    "2023": 79855,
+    "2024": 80696,
+    "2025": 77949
+  },
+  "days_missing": 0
+}

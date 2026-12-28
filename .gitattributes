@@ -1,0 +1,6 @@
+# Keep every file byte-for-byte: the checksums in SHA256SUMS.txt must survive a checkout on any system
+* -text
+*.pdf binary
+*.png binary
+*.gz binary
+*.bsp binary

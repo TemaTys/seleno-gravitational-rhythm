@@ -1,0 +1,458 @@
+[
+  {
+    "name": "tor2014.json",
+    "bytes": 153466,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272014%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:41.827262",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "636ee380884faf43fcb68e2703464eabf7c620b3190ac0502013d48ec9a461df"
+  },
+  {
+    "name": "tor2015.json",
+    "bytes": 153509,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272015%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:43.926447",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "96d138477a02f57cf859047a93e8f567cb6138cd543a328cab04180658f051a2"
+  },
+  {
+    "name": "tor2016.json",
+    "bytes": 154715,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272016%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:45.963432",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "064cf50f572439bd05c980d2cc31d03123697f01785cb88b13717470d768d22c"
+  },
+  {
+    "name": "tor2017.json",
+    "bytes": 154381,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272017%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:47.981966",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "4c9ea35904cbff2db6c22c4ff2495d8359c531d8c0872da04ce120168ec6db75"
+  },
+  {
+    "name": "tor2018.json",
+    "bytes": 154788,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272018%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:50.181526",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "fb9067db3d45dc3356544bbc0cbf91f6134d691e7051e49f2c5008f548b67395"
+  },
+  {
+    "name": "tor2019.json",
+    "bytes": 155143,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272019%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:52.286146",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "914c78399f2ad36725a0619ac4e13ce730bd38f346d506d3747cb9690f524540"
+  },
+  {
+    "name": "tor2020.json",
+    "bytes": 154741,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272020%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:54.386280",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "2834929d88e82805a622cb308b871489e6795b99aa1145aec91b19012fe2e975"
+  },
+  {
+    "name": "tor2021.json",
+    "bytes": 153489,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272021%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:56.517145",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "9d99f4edf342eeb3fcf1323206402063ff645ccfe0e925f43d500b992dac41c4"
+  },
+  {
+    "name": "tor2022.json",
+    "bytes": 154953,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272022%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:31:58.908030",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "60e332213056f54a6c28578153f8ffb5a04b319bc15af8fa13367cf2054b5a6b"
+  },
+  {
+    "name": "tor2023.json",
+    "bytes": 155910,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272023%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:32:01.053022",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "32bf14708f1d8b6f06774f5c9ca39e1c150552bd8473047857adba9c60d87898"
+  },
+  {
+    "name": "tor2024.json",
+    "bytes": 156269,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272024%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:32:03.332384",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "00c077709de25276302e26c4c7557beadbccf4c4db4e6ae82401f8407e53cd3d"
+  },
+  {
+    "name": "tor2025.json",
+    "bytes": 155491,
+    "url": "https://services.arcgis.com/S9th0jAJ7bqgIRjw/arcgis/rest/services/Major_Crime_Indicators_Open_Data/FeatureServer/0/query?where=OCC_YEAR%3D%272025%27&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22OBJECTID%22%2C+%22outStatisticFieldName%22%3A+%22n%22%7D%5D&groupByFieldsForStatistics=OCC_YEAR%2COCC_DOY%2CCSI_CATEGORY&returnGeometry=false&f=json",
+    "time": "2026-12-28T10:32:05.670337",
+    "modified": "Thu, 08 Oct 2026 13:23:11 GMT",
+    "sha256": "0cfcfea681b2657889e9eafe0b394a48aa5db54c050c2a8f6c7e71c33c66d2c7"
+  },
+  {
+    "name": "bos.json",
+    "bytes": 17779,
+    "url": "https://data.boston.gov/api/3/action/package_show?id=crime-incident-reports-august-2015-to-date-source-new-system",
+    "time": "2026-12-28T10:34:41.126128",
+    "modified": null,
+    "sha256": "46c6287dfd8af98e3b260668f4d0d11b4298b7c435ddd2fb2a7758d01546a397"
+  },
+  {
+    "name": "bos2023_b973d.csv",
+    "bytes": 58331280,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/b973d8cb-eeb2-4e7e-99da-c92938efc9c0/tmpzig26fgw.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083440Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=c375747bbdd930b24b3ea9ea4a8861a45d467d14f5f21e37b0634401e627ff45",
+    "time": "2026-12-28T10:35:12.479807",
+    "modified": "Sun, 27 Dec 2026 18:25:53 GMT",
+    "sha256": "6006e35beaadb6bf6eef2634d2d20c362f25e8d43d39a4427f89f711b2b86f3e"
+  },
+  {
+    "name": "bos2022_313e5.csv",
+    "bytes": 13201623,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/313e56df-6d77-49d2-9c49-ee411f10cf58/tmpdfeo3qy2.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083512Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e086a583e73c30e455c3741b02bd94e4362349a2fddd533ea2d06c2d6cf92882",
+    "time": "2026-12-28T10:35:32.496483",
+    "modified": "Wed, 11 Jan 2023 07:16:14 GMT",
+    "sha256": "7027effcee653265154d6758b1a5867f69659e34b8301549fe718ba389e41bd6"
+  },
+  {
+    "name": "fr.json",
+    "bytes": 256141,
+    "url": "https://www.data.gouv.fr/api/1/datasets/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/",
+    "time": "2026-12-28T10:35:37.860519",
+    "modified": null,
+    "sha256": "63acfbe2a4a5c97a67bd83fa19732b3ea09942233fe99092ceb913ade2d32cd7"
+  },
+  {
+    "name": "fr2025.csv",
+    "bytes": 6622493,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2025/20261030-141517/caract-2025.csv",
+    "time": "2026-12-28T10:35:47.183361",
+    "modified": "Fri, 30 Oct 2026 14:15:19 GMT",
+    "sha256": "2e2451b411ba40d05ff1cd455b63619b54f7356b7e8b543af97a004b7f3dcdf7"
+  },
+  {
+    "name": "fr2024.csv",
+    "bytes": 6538156,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2024/20251021-115900/caract-2024.csv",
+    "time": "2026-12-28T10:35:52.206600",
+    "modified": "Mon, 19 Oct 2026 17:22:16 GMT",
+    "sha256": "45a69360aeb566f9065e079c5e9840fb1068e71cd4e6fcc34cb9fdcaff04b391"
+  },
+  {
+    "name": "bos2021_f4495.csv",
+    "bytes": 12941444,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/f4495ee9-c42c-4019-82c1-d067f07e45d2/tmpfap3hfze.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083532Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=2b97fe59767f77cddc1d0508ee44643d3f0dfbae7520abad1ca838d484d4793e",
+    "time": "2026-12-28T10:35:54.414795",
+    "modified": "Wed, 11 Jan 2023 07:14:47 GMT",
+    "sha256": "04b50b4876d746d49683ab22e8c35e9241839d12268fdb0405597094d3e0d8ed"
+  },
+  {
+    "name": "fr2023.csv",
+    "bytes": 6591826,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2023/20241028-103125/caract-2023.csv",
+    "time": "2026-12-28T10:35:55.527634",
+    "modified": "Mon, 19 Oct 2026 17:30:24 GMT",
+    "sha256": "e6cb8685b7e144e56365bed7c542bd90a95c3512431b9ba0e62a01cfd4a87ac0"
+  },
+  {
+    "name": "fr2020.csv",
+    "bytes": 5655584,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2019/20211110-111202/caracteristiques-2020.csv",
+    "time": "2026-12-28T10:35:59.965080",
+    "modified": "Mon, 19 Oct 2026 17:19:35 GMT",
+    "sha256": "5162035d7933b3e9e94bf16d9af1bf26e98513f3e09ca4b4514b5893f38a43ee"
+  },
+  {
+    "name": "fr2019.csv",
+    "bytes": 6998722,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20201105-104400/caracteristiques-2019.csv",
+    "time": "2026-12-28T10:36:05.264887",
+    "modified": "Mon, 19 Oct 2026 17:56:29 GMT",
+    "sha256": "501e5e520af20555b46d8191874ba0cda78cea9cdf6506eae72857ad21cad4d4"
+  },
+  {
+    "name": "fr2018.csv",
+    "bytes": 4638375,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20191014-111741/caracteristiques-2018.csv",
+    "time": "2026-12-28T10:36:10.256065",
+    "modified": "Mon, 19 Oct 2026 15:06:17 GMT",
+    "sha256": "2beb46aa3848115dfead1679e538bb72826e7489da78f6c343265412b2895bd0"
+  },
+  {
+    "name": "fr2017.csv",
+    "bytes": 4851687,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20180927-111012/caracteristiques-2017.csv",
+    "time": "2026-12-28T10:36:13.478462",
+    "modified": "Mon, 19 Oct 2026 15:06:01 GMT",
+    "sha256": "d369ef338ffcaf43006b4f7b8358a8134402e1ac5f0107087320792a8fa0a2a6"
+  },
+  {
+    "name": "fr2016.csv",
+    "bytes": 4557000,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20170915-153739/caracteristiques_2016.csv",
+    "time": "2026-12-28T10:36:15.447762",
+    "modified": "Mon, 19 Oct 2026 15:05:48 GMT",
+    "sha256": "80367f9b96cb99226ad64af48bbf1c9213f3390c29da0010bdd37ee997c69116"
+  },
+  {
+    "name": "fr2015.csv",
+    "bytes": 4369670,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-181230/caracteristiques_2015.csv",
+    "time": "2026-12-28T10:36:17.056650",
+    "modified": "Mon, 19 Oct 2026 15:05:10 GMT",
+    "sha256": "64e78206b1715426ec44c0162117929d37799bdaa3aef3362e0d2693924ec252"
+  },
+  {
+    "name": "bos2020_be047.csv",
+    "bytes": 12626067,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/be047094-85fe-4104-a480-4fa3d03f9623/tmpkd_w64k_.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083554Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=1765d6cd180e3a2b7515c87afb24487e3837398230a9dfb6227b79a1e95ea621",
+    "time": "2026-12-28T10:36:17.293471",
+    "modified": "Wed, 11 Jan 2023 07:13:06 GMT",
+    "sha256": "25a54ca00b8513f526e02e97c5b05ce7db0638603d2d77cbcb9b3757aa0abac4"
+  },
+  {
+    "name": "fr2014.csv",
+    "bytes": 4355745,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-153701/caracteristiques_2014.csv",
+    "time": "2026-12-28T10:36:18.299168",
+    "modified": "Mon, 19 Oct 2026 15:00:25 GMT",
+    "sha256": "5161d8614d4ecb6d851f75b0d326b14f76b564f3da362dad9e9ddea69ff2b12d"
+  },
+  {
+    "name": "fr2013.csv",
+    "bytes": 4225215,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154105/caracteristiques_2013.csv",
+    "time": "2026-12-28T10:36:19.264762",
+    "modified": "Mon, 19 Oct 2026 15:00:52 GMT",
+    "sha256": "46cfe1e01ec49d88dbb227685a96287cc4a342b8fc29a7b8b02f12b4ed272f73"
+  },
+  {
+    "name": "fr2012.csv",
+    "bytes": 4477777,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154431/caracteristiques_2012.csv",
+    "time": "2026-12-28T10:36:20.317588",
+    "modified": "Mon, 19 Oct 2026 15:01:29 GMT",
+    "sha256": "23c3356a24ca415eb8fe73ca170d393193e2c66036ea7df8237d02be053d5dc7"
+  },
+  {
+    "name": "fr2011.csv",
+    "bytes": 4800826,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-154723/caracteristiques_2011.csv",
+    "time": "2026-12-28T10:36:21.536648",
+    "modified": "Mon, 19 Oct 2026 15:01:46 GMT",
+    "sha256": "9649de4bb4552026ff916c2216276f7171b395e1eb90d5699b3c1aad5309543e"
+  },
+  {
+    "name": "fr2010.csv",
+    "bytes": 4997218,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/20150806-155035/caracteristiques_2010.csv",
+    "time": "2026-12-28T10:36:22.942812",
+    "modified": "Mon, 19 Oct 2026 15:02:36 GMT",
+    "sha256": "7f87044b8990707056f22531143838698e5a3f8d19cc92ac77b56d824f765861"
+  },
+  {
+    "name": "fr2009.csv",
+    "bytes": 4792491,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160422-111851/caracteristiques_2009.csv",
+    "time": "2026-12-28T10:36:24.214907",
+    "modified": "Mon, 19 Oct 2026 12:45:36 GMT",
+    "sha256": "13319ccfd74a5c41deeeaf3ea79d48ac35f3b472dd508405eb30ef4b6365674d"
+  },
+  {
+    "name": "fr2008.csv",
+    "bytes": 5254620,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180939/caracteristiques_2008.csv",
+    "time": "2026-12-28T10:36:25.861867",
+    "modified": "Mon, 19 Oct 2026 15:05:09 GMT",
+    "sha256": "78e549491020b55ba20f7f7e7ff01293d925c0801982d2dc016c379d18508c7f"
+  },
+  {
+    "name": "fr2007.csv",
+    "bytes": 5747210,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180642/caracteristiques_2007.csv",
+    "time": "2026-12-28T10:36:27.016071",
+    "modified": "Mon, 19 Oct 2026 15:04:50 GMT",
+    "sha256": "f90404b5dd1da9b28fcbbc7fbd8ad59a20bbc0ab85aa0b2b5ef5bc4bda6a8887"
+  },
+  {
+    "name": "fr2006.csv",
+    "bytes": 5744935,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160909-180009/caracteristiques_2006.csv",
+    "time": "2026-12-28T10:36:28.682776",
+    "modified": "Mon, 19 Oct 2026 15:04:03 GMT",
+    "sha256": "bf6bf6c6970678af86c41f6719f8739d3db40d4d9f302ee86d8a4d3b58367af8"
+  },
+  {
+    "name": "fr2005.csv",
+    "bytes": 5943766,
+    "url": "https://static.data.gouv.fr/resources/base-de-donnees-accidents-corporels-de-la-circulation/20160913-155958/caracteristiques_2005.csv",
+    "time": "2026-12-28T10:36:31.040070",
+    "modified": "Mon, 19 Oct 2026 15:05:26 GMT",
+    "sha256": "da0269a1fcffb760d80de3ba7fad3c31d7d6782bf24b686736febb7ec6489614"
+  },
+  {
+    "name": "bos2019_34e0a.csv",
+    "bytes": 14055279,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/34e0ae6b-8c94-4998-ae9e-1b51551fe9ba/tmp6w6ts2d7.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083616Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=59510db81130d3c5a5701dfcbd4f915ef36e48058458e4fa87122262f0481b4e",
+    "time": "2026-12-28T10:36:31.819693",
+    "modified": "Wed, 11 Jan 2023 07:11:37 GMT",
+    "sha256": "78ca9758785b5200f61cafebc8c381651dfa6645879bfc4fd3d13539b31aa2fc"
+  },
+  {
+    "name": "bos2018_e86f8.csv",
+    "bytes": 17694727,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/e86f8e38-a23c-4c1a-8455-c8f94210a8f1/tmpf_uzkqpk.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083631Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=99e03f908a7acee1aaa596706b582b74359ab92484966102aaf30674097c23a2",
+    "time": "2026-12-28T10:36:49.960075",
+    "modified": "Wed, 11 Jan 2023 07:09:58 GMT",
+    "sha256": "dcfe8337c736b38eb6b6e3bba63b78de1352eddada467dac98c16d774c966658"
+  },
+  {
+    "name": "fr2022.csv",
+    "bytes": 6884406,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2021/20231005-093927/carcteristiques-2022.csv",
+    "time": "2026-12-28T10:37:09.723460",
+    "modified": "Mon, 19 Oct 2026 17:48:27 GMT",
+    "sha256": "0b6e3b67192729b117697fd598a271b859fd5a48898bf10987eb047a0fb7ee1e"
+  },
+  {
+    "name": "fr2021.csv",
+    "bytes": 7045926,
+    "url": "https://static.data.gouv.fr/resources/bases-de-donnees-annuelles-des-accidents-corporels-de-la-circulation-routiere-annees-de-2005-a-2020/20221024-113743/carcteristiques-2021.csv",
+    "time": "2026-12-28T10:37:15.327235",
+    "modified": "Mon, 19 Oct 2026 18:05:31 GMT",
+    "sha256": "2af1ce3b896ccce9645836eba43a01b4430edaaa984cd1d5a5f099dc8df95b40"
+  },
+  {
+    "name": "bos2017_64ad0.csv",
+    "bytes": 18056131,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/64ad0053-842c-459b-9833-ff53d568f2e3/tmp3apxsafn.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083649Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=e0b8f41d832a73cdbb85e01c72d74ff936e2814d80ea944dde7fc3533dc3135a",
+    "time": "2026-12-28T10:37:19.114989",
+    "modified": "Wed, 11 Jan 2023 07:08:00 GMT",
+    "sha256": "739edaacd43c8b87e8b7f4e693f57f97334fd4ad570759653675f27ae2918ba2"
+  },
+  {
+    "name": "bos2016_b6c4e.csv",
+    "bytes": 17704002,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/b6c4e2c3-7b1e-4f4a-b019-bef8c6a0e882/tmp3ochjtdc.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083718Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=898b5cf7175e5afd381a6542e5d75cb8fe10c7a0fb7affe3aa024454a157746b",
+    "time": "2026-12-28T10:37:36.645132",
+    "modified": "Wed, 11 Jan 2023 07:05:34 GMT",
+    "sha256": "0eaa3d216c6642b41754b32c4bf81d6e99c3a58b0796bc143bc54147e6f5a568"
+  },
+  {
+    "name": "bos2015_79203.csv",
+    "bytes": 9677368,
+    "url": "https://s3.amazonaws.com:443/og-production-open-data-bostonma-892364687672/resources/792031bf-b9bb-467c-b118-fe795befdf00/tmpzr3l5bxw.csv?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47RIURE4GBO7RAJI%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T083736Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=5fbe6e60b0a46dcc122760d5b793d8827e8de63baa24e863f3a251c08a71ef01",
+    "time": "2026-12-28T10:37:44.579511",
+    "modified": "Wed, 11 Jan 2023 07:02:34 GMT",
+    "sha256": "b36176fb45195df2d488d5b311e67e0e9f90e81cdca76e3178a8c3fb5b5a090c"
+  },
+  {
+    "name": "fire2021.csv",
+    "bytes": 25792680,
+    "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2021_datasd.csv",
+    "time": "2026-12-28T10:38:04.447788",
+    "modified": "Thu, 17 Apr 2025 22:04:03 GMT",
+    "sha256": "bf4fda61532559131615f22857f5164e7241267b8df0deb4cc6397025658e30f"
+  },
+  {
+    "name": "fire2022.csv",
+    "bytes": 25857446,
+    "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2022_datasd.csv",
+    "time": "2026-12-28T10:38:23.927835",
+    "modified": "Thu, 17 Apr 2025 22:03:59 GMT",
+    "sha256": "96151381e806bc62cb748af4fe73584cae02e9c4ed3b27171cdabdbeb86c3eff"
+  },
+  {
+    "name": "fire2023.csv",
+    "bytes": 26408840,
+    "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2023_datasd.csv",
+    "time": "2026-12-28T10:38:42.525861",
+    "modified": "Thu, 17 Apr 2025 22:03:52 GMT",
+    "sha256": "7638e913d891b013f3b93db8f046589631dfd31138e7eaf3ef6de6ae8477ea79"
+  },
+  {
+    "name": "fire2024.csv",
+    "bytes": 27091513,
+    "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2024_datasd.csv",
+    "time": "2026-12-28T10:39:01.656338",
+    "modified": "Thu, 17 Apr 2025 22:04:03 GMT",
+    "sha256": "790ad0a8212c9a6e6ecd7bb1af952e2781364824f9d46133ff606507d32c968b"
+  },
+  {
+    "name": "fire2025.csv",
+    "bytes": 26374445,
+    "url": "https://seshat.datasd.org/fire_ems_incidents/fd_incidents_2025_datasd.csv",
+    "time": "2026-12-28T10:39:18.587246",
+    "modified": "Wed, 31 Dec 2025 08:01:11 GMT",
+    "sha256": "56c44f674de3333819540364221737dd2c373d1f25e4dae72f26240198596c3c"
+  },
+  {
+    "name": "sd2021.csv",
+    "bytes": 34240534,
+    "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2021_datasd.csv",
+    "time": "2026-12-28T10:39:34.737088",
+    "modified": "Sun, 27 Dec 2026 14:05:53 GMT",
+    "sha256": "844a43523d752c77c78e867e9a9dd003f9a4b06eddafad4bbf5bae6a10136d28"
+  },
+  {
+    "name": "sd2022.csv",
+    "bytes": 32065940,
+    "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2022_datasd.csv",
+    "time": "2026-12-28T10:39:48.990830",
+    "modified": "Sun, 27 Dec 2026 14:05:59 GMT",
+    "sha256": "a032181ee4118958f3fca355f7e2c63aeeff27a575dc4e9462e3d43bcccc1d5a"
+  },
+  {
+    "name": "sd2023.csv",
+    "bytes": 31446277,
+    "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2023_datasd.csv",
+    "time": "2026-12-28T10:40:05.346390",
+    "modified": "Sun, 27 Dec 2026 14:06:04 GMT",
+    "sha256": "f0146a345dfbe03f1fde9141d00a7febbf3116467cfa1c6df1602f0b50a08e02"
+  },
+  {
+    "name": "sd2024.csv",
+    "bytes": 31504859,
+    "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2024_datasd.csv",
+    "time": "2026-12-28T10:40:24.831585",
+    "modified": "Sun, 27 Dec 2026 14:06:09 GMT",
+    "sha256": "3ce0a073bc94d01d26e8584e075f10de99c7874e8e5fc54ad2aff0f0bda0cc2b"
+  },
+  {
+    "name": "sd2025.csv",
+    "bytes": 30164903,
+    "url": "https://seshat.datasd.org/police_nibrs/pd_nibrs_2025_datasd.csv",
+    "time": "2026-12-28T10:41:03.059767",
+    "modified": "Sun, 27 Dec 2026 14:06:14 GMT",
+    "sha256": "6759a4bad096a9a89950ac8c354728a75ad23fb5d4ed63210a53b5dedfe69800"
+  },
+  {
+    "name": "sleep.zip",
+    "bytes": 5001663,
+    "url": "https://zenodo.org/records/24071936/files/guadarf/Lunar-gravity-sleep-v2.0-PNAS.zip?download=1",
+    "time": "2026-12-28T10:43:14.088533",
+    "modified": null,
+    "sha256": "e093b5aba215e61865dac085c38e61f454c3250d84b5d566e437c049a888f152"
+  },
+  {
+    "name": "gb.csv",
+    "bytes": 1534937928,
+    "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-1979-latest-published-year.csv",
+    "time": "2026-12-28T10:47:59.156204",
+    "modified": null,
+    "sha256": "7b80a3a8d9df7b54633a4019e73c8512ca052b166ca2afac0fff4d1448565edc"
+  },
+  {
+    "name": "mta.csv",
+    "bytes": 648379,
+    "url": "https://data.ny.gov/resource/sayj-mze2.csv?%24where=date+%3E%3D+%272020-03-01T00%3A00%3A00%27+AND+date+%3C+%272026-01-01T00%3A00%3A00%27&%24limit=40000",
+    "time": "2026-12-28T11:08:31.899172",
+    "modified": "Fri, 25 Dec 2026 23:03:41 GMT",
+    "sha256": "d9742061cc9c4160f761eab9c5ce52e5dd82eb724a19305e2c79d5af762c651e"
+  }
+]

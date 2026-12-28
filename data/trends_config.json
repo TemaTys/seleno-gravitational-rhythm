@@ -1,0 +1,12 @@
+{
+ "start_date": "2015-01-01",
+ "end_date": "2026-06-20",
+ "hl": "en-US",
+ "tz_minutes": 300,
+ "geo": "US-NY",
+ "window_days": 269,
+ "overlap_days": 20,
+ "rebase_global_max_to_100": true,
+ "apply_mean_filter": true,
+ "min_mean_index": 8.0
+}

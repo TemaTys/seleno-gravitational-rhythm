@@ -1,0 +1,1187 @@
+{
+ "records": [
+  {
+   "db": "seattle",
+   "id": "tazs-3rd5",
+   "url": "https://data.seattle.gov/api/views/tazs-3rd5",
+   "date": "offense_date",
+   "status": "column present",
+   "title": "SPD Crime Data: 2008-Present",
+   "label": "Offense Date",
+   "explanation": "Date of Offense is the Offense start date and if null then Event Start Date.",
+   "note": "The Seattle Police Department (SPD) replaced its Records Management System (RMS) in May 2019. To preserve data quality and continuity between systems (2008-Present), SPD relied on the National Incident-Based Reporting System (NIBRS). T"
+  },
+  {
+   "db": "austin",
+   "id": "fdj4-gpfu",
+   "url": "https://data.austintexas.gov/api/views/fdj4-gpfu",
+   "date": "occ_date",
+   "status": "column present",
+   "title": "Crime Reports",
+   "label": "Occurred Date",
+   "explanation": "Date the incident occurred",
+   "note": "AUSTIN POLICE DATA DISCLAIMER:\nPlease read and understand the following information.\n\nThis dataset contains a record of each incident to which APD responded and a report was written.\nPlease note that a single incident may involve multi"
+  },
+  {
+   "db": "buffalo",
+   "id": "d6g9-xbgu",
+   "url": "https://data.buffalony.gov/api/views/d6g9-xbgu",
+   "date": "incident_datetime",
+   "status": "column present",
+   "title": "Crime Incidents",
+   "label": "Incident Datetime",
+   "explanation": "The date and time of the crime incident.",
+   "note": "This is a dataset of crime incidents in the City of Buffalo. This dataset is updated daily and offers a preliminary look at crime reports in the City of Buffalo. See disclaimer in metadata below for further information."
+  },
+  {
+   "db": "sf2018",
+   "id": "wg3w-h783",
+   "url": "https://data.sf.gov/api/views/wg3w-h783",
+   "date": "incident_date",
+   "status": "column present",
+   "title": "Police Department Incident Reports: 2018 to Present",
+   "label": "Incident Date",
+   "explanation": "The date the incident occurred",
+   "note": " Note: All incident locations are mapped to nearby intersections to ensure anonymity. The locations of incidents reported before April 24, 2024 are currently mapped to a slightly different set of intersections than those reported on or"
+  },
+  {
+   "db": "batonrouge",
+   "id": "fabb-cnnu",
+   "url": "https://data.brla.gov/api/views/fabb-cnnu",
+   "date": "offense_date",
+   "status": "column present",
+   "title": "Legacy Baton Rouge Police Crime Incidents",
+   "label": "OFFENSE DATE",
+   "explanation": "Date of when the crime occurred",
+   "note": "***On January 1, 2021, the Baton Rouge Police Department switched to a new reporting system. This dataset contains data starting on 1/1/2011 through 12/31/2020. For data from 1/1/2021 onward, please visit: https://data.brla.gov/Public-"
+  },
+  {
+   "db": "montgomery",
+   "id": "icn6-v9z3",
+   "url": "https://data.montgomerycountymd.gov/api/views/icn6-v9z3",
+   "date": "start_date",
+   "status": "column present",
+   "title": "Crime",
+   "label": "Start_Date_Time",
+   "explanation": "Occurred from date/time",
+   "note": "Updated daily postings on Montgomery County’s open data website, dataMontgomery, provide the public with direct access to crime statistic databases - including raw data and search functions – of reported County crime. The data presente"
+  },
+  {
+   "db": "seattle_fire",
+   "id": "kzjm-xkqj",
+   "url": "https://data.seattle.gov/api/views/kzjm-xkqj",
+   "date": "datetime",
+   "status": "column present",
+   "title": "Seattle Real Time Fire 911 Calls",
+   "label": "Datetime",
+   "explanation": "The date and time of the call.",
+   "note": "Provides Seattle Fire Department 911 dispatches. Updated every 5 minutes."
+  },
+  {
+   "db": "seattle_911",
+   "id": "33kz-ixgy",
+   "url": "https://data.seattle.gov/api/views/33kz-ixgy",
+   "date": "cad_event_original_time_queued",
+   "status": "column present",
+   "title": "Call Data",
+   "label": "CAD Event Original Time Queued",
+   "explanation": "The time a CAD Event was orginated or first recieved.",
+   "note": "Please review this brief video for a better understanding of how these data are created: https://www.youtube.com/watch?v=lvTCjVHxpAU\n\nThis data represents police response activity. Each row is a record of a Call for Service (CfS) logge"
+  },
+  {
+   "db": "sf_fire",
+   "id": "nuek-vuh3",
+   "url": "https://data.sf.gov/api/views/nuek-vuh3",
+   "date": "call_date",
+   "status": "column present",
+   "title": "Fire Department and Emergency Medical Services Dispatched Calls for Service",
+   "label": "Call Date",
+   "explanation": "Date the call is received at the 911 Dispatch Center. Used for reporting purposes.",
+   "note": " A. SUMMARY \nFire Calls-For-Service includes all fire units' responses to 911 calls from the city's Computer-Aided Dispatch (“CAD”) system. This includes responses to Medical Incidents requiring EMS staff. Each record includes the call"
+  },
+  {
+   "db": "fdny",
+   "id": "8m42-w767",
+   "url": "https://data.cityofnewyork.us/api/views/8m42-w767",
+   "date": "incident_datetime",
+   "status": "column present",
+   "title": "Fire Incident Dispatch Data",
+   "label": "INCIDENT_DATETIME",
+   "explanation": "",
+   "note": "The Fire Incident Dispatch Data file contains data that is generated by the Starfire Computer Aided Dispatch System. The data spans from the time the incident is created in the system to the time the incident is closed in the system.  "
+  },
+  {
+   "db": "nyc_crash",
+   "id": "h9gi-nx95",
+   "url": "https://data.cityofnewyork.us/api/views/h9gi-nx95",
+   "date": "crash_date",
+   "status": "column present",
+   "title": "Motor Vehicle Collisions - Crashes",
+   "label": "CRASH DATE",
+   "explanation": "Occurrence date of collision",
+   "note": "The Motor Vehicle Collisions crash table contains details on the crash event. Each row represents a crash event. The Motor Vehicle Collisions data tables contain information from all police reported motor vehicle collisions in NYC.  Vi"
+  },
+  {
+   "db": "chicago_crash",
+   "id": "85ca-t3if",
+   "url": "https://data.cityofchicago.org/api/views/85ca-t3if",
+   "date": "crash_date",
+   "status": "column present",
+   "title": "Traffic Crashes - Crashes",
+   "label": "CRASH_DATE",
+   "explanation": "Date and time of crash as entered by the reporting officer",
+   "note": "  Note: As of 5/20/2026 we have added IDOT_CONTROL_NO to the dataset.  -- Crash data shows information about each traffic crash on city streets within the City of Chicago limits and under the jurisdiction of Chicago Police Department ("
+  },
+  {
+   "db": "nola_911",
+   "id": "jsyu-nz5r",
+   "url": "https://data.nola.gov/api/views/jsyu-nz5r",
+   "year": 2014,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2014",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2014. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. In "
+  },
+  {
+   "db": "nola_911",
+   "id": "w68y-xmk6",
+   "url": "https://data.nola.gov/api/views/w68y-xmk6",
+   "year": 2015,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2015",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2015. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. In "
+  },
+  {
+   "db": "nola_911",
+   "id": "wgrp-d3ma",
+   "url": "https://data.nola.gov/api/views/wgrp-d3ma",
+   "year": 2016,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2016",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2016. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. In "
+  },
+  {
+   "db": "nola_911",
+   "id": "bqmt-f3jk",
+   "url": "https://data.nola.gov/api/views/bqmt-f3jk",
+   "year": 2017,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2017",
+   "label": "TimeCreate",
+   "explanation": "The NOPD TimeCreate associated with the call for service. This is the time stamp of the create time of the incident in the CAD system.",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2017. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. In "
+  },
+  {
+   "db": "nola_911",
+   "id": "9san-ivhk",
+   "url": "https://data.nola.gov/api/views/9san-ivhk",
+   "year": 2018,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2018",
+   "label": "TimeCreate",
+   "explanation": "The NOPD TimeCreate associated with the call for service. This is the time stamp of the create time of the incident in the CAD system.",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2018. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. In "
+  },
+  {
+   "db": "nola_911",
+   "id": "qf6q-pp4b",
+   "url": "https://data.nola.gov/api/views/qf6q-pp4b",
+   "year": 2019,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2019",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2019. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "hp7u-i9hf",
+   "url": "https://data.nola.gov/api/views/hp7u-i9hf",
+   "year": 2020,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Call for Service 2020",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2020. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "3pha-hum9",
+   "url": "https://data.nola.gov/api/views/3pha-hum9",
+   "year": 2021,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2021",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2021. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "nci8-thrr",
+   "url": "https://data.nola.gov/api/views/nci8-thrr",
+   "year": 2022,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2022",
+   "label": "TimeCreate",
+   "explanation": "",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2022. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "pc5d-tvaw",
+   "url": "https://data.nola.gov/api/views/pc5d-tvaw",
+   "year": 2023,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2023",
+   "explanation": "",
+   "label": "TimeCreate",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2023. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "2zcj-b6ts",
+   "url": "https://data.nola.gov/api/views/2zcj-b6ts",
+   "year": 2024,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2024",
+   "explanation": "",
+   "label": "TimeCreate",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2023. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "4xwx-sfte",
+   "url": "https://data.nola.gov/api/views/4xwx-sfte",
+   "year": 2025,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2025",
+   "explanation": "",
+   "label": "TimeCreate",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2025. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "nola_911",
+   "id": "es9j-6y5d",
+   "url": "https://data.nola.gov/api/views/es9j-6y5d",
+   "year": 2026,
+   "date": "timecreate",
+   "status": "column present",
+   "title": "Calls for Service 2026",
+   "explanation": "",
+   "label": "TimeCreate",
+   "note": "This dataset reflects incidents that have been reported to the New Orleans Police Department in 2026. Data is provided by Orleans Parish Communication District (OPCD), the administrative office of 9-1-1 for the City of New Orleans. Ple"
+  },
+  {
+   "db": "cincy_911",
+   "id": "y8vb-stgi",
+   "url": "https://data.cincinnati-oh.gov/api/views/y8vb-stgi",
+   "date": "calldatetime",
+   "status": "column present",
+   "title": "Cincinnati Police Calls for Service",
+   "explanation": "Date and/or time that the call was received",
+   "label": "CallDateTime",
+   "note": "This dataset includes police-related calls for service and self-initiated activity recorded through the computer-aided dispatch system.\n\nThis dataset refreshes daily at 8:00am."
+  },
+  {
+   "db": "cincinnati",
+   "id": "t9kw-3jfx",
+   "url": "https://data.cincinnati-oh.gov/api/views/t9kw-3jfx",
+   "date": "eventdate",
+   "status": "column present",
+   "title": "Cincinnati Police Department Reported Crime Dataset",
+   "explanation": "The date/time the offense occurred",
+   "label": "EventDate",
+   "note": "This dataset includes reported crime incidents used to support public crime trend reporting by the Cincinnati Crime Analysis & Problem Solving (CAPS) section of the Cincinnati Police Department. \n\nThis dataset refreshes updates once a "
+  },
+  {
+   "db": "cincy_crash",
+   "id": "7iz8-ecuw",
+   "url": "https://data.cincinnati-oh.gov/api/views/7iz8-ecuw",
+   "date": "eventdate",
+   "status": "column present",
+   "title": "Cincinnati Police Department Reported Traffic Crashes",
+   "explanation": "Date and/or time that the event occurred. Dates may differ from report submission date ",
+   "label": "EventDate",
+   "note": "This dataset includes reported traffic crashes in Cincinnati, including crash details and people involved.\n\nThis dataset refreshes daily at 8:00 am. \n\nPlease view the attachment below for additional information on methodology, definiti"
+  },
+  {
+   "db": "austin_crash",
+   "id": "y2wy-tgr5",
+   "url": "https://data.austintexas.gov/api/views/y2wy-tgr5",
+   "date": "crash_timestamp_ct",
+   "status": "column present",
+   "title": "Austin Crash Report Data - Crash Level Records",
+   "explanation": "The timestamp at which the crash occurred, in US/Central time.",
+   "label": "Crash timestamp (US/Central)",
+   "note": "This dataset contains traffic crash records for crashes which have occurred within current City of Austin Full Purpose boundaries, inclusive of all public safety jurisdictions, in the last ten years. It is one of two datasets which pow"
+  },
+  {
+   "db": "mont_crash",
+   "id": "bhju-22kf",
+   "url": "https://data.montgomerycountymd.gov/api/views/bhju-22kf",
+   "date": "crash_date_time",
+   "status": "column present",
+   "title": "Crash Reporting - Incidents Data",
+   "explanation": "Date and Time of crash.\n",
+   "label": "Crash Date/Time",
+   "note": "This dataset provides general information about each collision and details of all traffic collisions occurring on county and local roadways within Montgomery County, as collected via the Automated Crash Reporting System (ACRS) of the M"
+  },
+  {
+   "db": "br_crash",
+   "id": "2tu5-7kif",
+   "url": "https://data.brla.gov/api/views/2tu5-7kif",
+   "date": "crash_date",
+   "status": "column present",
+   "title": "Legacy Baton Rouge Traffic Incidents (2010 - 2020)",
+   "explanation": "Date of crash",
+   "label": "CRASH DATE",
+   "note": "***On January 1, 2021, the Baton Rouge Police Department switched to a new reporting system. This dataset contains data from 1/1/2010 to 12/31/2020.   For data from 1/1/2021 to 8/29/22 please visit: https://data.brla.gov/Transportation"
+  },
+  {
+   "db": "la_crash",
+   "id": "d5tf-ez2w",
+   "url": "https://data.lacity.org/api/views/d5tf-ez2w",
+   "date": "date_occ",
+   "status": "column present",
+   "title": "Traffic Collision Data from 2010 to Present",
+   "explanation": "MM/DD/YYYY",
+   "label": "Date Occurred",
+   "note": "***Notice: Transition to Modernized Traffic Collision Reporting\nThe Los Angeles Police Department (LAPD) has transitioned traffic collision reporting to a new Records Management System (RMS) as part of our ongoing efforts to modernize "
+  },
+  {
+   "db": "mont_911",
+   "id": "98cc-bc7d",
+   "url": "https://data.montgomerycountymd.gov/api/views/98cc-bc7d",
+   "date": "start_time",
+   "status": "column present",
+   "title": "Police Dispatched Incidents",
+   "explanation": "Incident call pickup date/time",
+   "label": "Start Time",
+   "note": "This dataset contains a list of Police Dispatched Incidents records.\r\nUpdate Frequency : 4 Times Daily"
+  },
+  {
+   "db": "princegeorges",
+   "id": "wb4e-w4nf",
+   "url": "https://data.princegeorgescountymd.gov/api/views/wb4e-w4nf",
+   "year": 2017,
+   "date": "date",
+   "status": "column present",
+   "title": "Crime Incidents February 2017 to 5th July 2023",
+   "explanation": "",
+   "label": "Date",
+   "note": "The Prince George’s County Police Department (PGPD) provides the displayed data as a service to our community. The included data does not represent every call for service handled by PGPD. Information is provided regarding traffic accid"
+  },
+  {
+   "db": "princegeorges",
+   "id": "xjru-idbe",
+   "url": "https://data.princegeorgescountymd.gov/api/views/xjru-idbe",
+   "year": 2023,
+   "date": "date",
+   "status": "column present",
+   "title": "Crime Incidents July 2023 to Present",
+   "explanation": "",
+   "label": "Date",
+   "note": "The Prince George’s County Police Department (PGPD) provides the displayed data as a service to our community. The included data does not represent every call for service handled by PGPD. Information is provided regarding traffic accid"
+  },
+  {
+   "db": "norfolk",
+   "id": "r7bn-2egr",
+   "url": "https://data.norfolk.gov/api/views/r7bn-2egr",
+   "date": "date_occu",
+   "status": "column present",
+   "title": "Police Incident Reports",
+   "explanation": "Date the incident occurred ",
+   "label": "Date of Occurrence",
+   "note": "This dataset contains incident reports recorded by the Norfolk Police Department that occurred over the last five years. Incidents can be searched by type, location, date and time of occurrence.  This dataset is updated daily."
+  },
+  {
+   "db": "cosprings",
+   "id": "bc88-hemr",
+   "url": "https://policedata.coloradosprings.gov/api/views/bc88-hemr",
+   "date": "occurredfromdate",
+   "status": "column present",
+   "title": "Crime Level Data",
+   "explanation": "Date offense first began",
+   "label": "Occurred From Date",
+   "note": "This dataset includes all criminal offenses reported to the Colorado Springs Police Department. Each case report (incident) may have several offenses. Each offense may have multiple suspects and/or victims.\n\nImportant: This dataset pro"
+  },
+  {
+   "db": "lapd_911",
+   "id": "iy4q-t9vr",
+   "url": "https://data.lacity.org/api/views/iy4q-t9vr",
+   "year": 2010,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2010",
+   "explanation": "",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year of 2010. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "4tmc-7r6g",
+   "url": "https://data.lacity.org/api/views/4tmc-7r6g",
+   "year": 2011,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2011",
+   "explanation": "",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2011. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "i7pm-cnmm",
+   "url": "https://data.lacity.org/api/views/i7pm-cnmm",
+   "year": 2012,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2012",
+   "explanation": "",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2012. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "urhh-yf63",
+   "url": "https://data.lacity.org/api/views/urhh-yf63",
+   "year": 2013,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2013",
+   "explanation": "",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2013. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "mgue-vbsx",
+   "url": "https://data.lacity.org/api/views/mgue-vbsx",
+   "year": 2014,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2014",
+   "explanation": "MM/DD/YYYY",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2014. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "tss8-455b",
+   "url": "https://data.lacity.org/api/views/tss8-455b",
+   "year": 2015,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2015",
+   "explanation": "MM/DD/YYYY",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2015. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "xwgr-xw5q",
+   "url": "https://data.lacity.org/api/views/xwgr-xw5q",
+   "year": 2016,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2016",
+   "explanation": "MM/DD/YYYY",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2016. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "ryvm-a59m",
+   "url": "https://data.lacity.org/api/views/ryvm-a59m",
+   "year": 2017,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2017",
+   "explanation": "",
+   "label": "Dispatch Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2017. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "nayp-w2tw",
+   "url": "https://data.lacity.org/api/views/nayp-w2tw",
+   "year": 2018,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2018",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2018. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "r4ka-x5je",
+   "url": "https://data.lacity.org/api/views/r4ka-x5je",
+   "year": 2019,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2019",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2019. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "84iq-i2r6",
+   "url": "https://data.lacity.org/api/views/84iq-i2r6",
+   "year": 2020,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2020",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2020. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "cibt-wiru",
+   "url": "https://data.lacity.org/api/views/cibt-wiru",
+   "year": 2021,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2021",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2021. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "u6ri-98iw",
+   "url": "https://data.lacity.org/api/views/u6ri-98iw",
+   "year": 2022,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2022",
+   "explanation": "Dispatch Date",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2022. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "uq7m-rynj",
+   "url": "https://data.lacity.org/api/views/uq7m-rynj",
+   "year": 2023,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2023",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles in the year 2023. This data is as accurate as the data in the database. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "lapd_911",
+   "id": "xjgu-z4ju",
+   "url": "https://data.lacity.org/api/views/xjgu-z4ju",
+   "year": 2024,
+   "date": "dispatch_date",
+   "status": "column present",
+   "title": "LAPD Calls for Service 2024 to Present",
+   "explanation": "",
+   "label": "Dispatch_Date",
+   "note": "This dataset reflects calls for service incidents in the City of Los Angeles from 2024 to the present. It is as accurate as the database data. Please note questions or concerns in the comments."
+  },
+  {
+   "db": "kansascity",
+   "id": "kbzx-7ehe",
+   "url": "https://data.kcmo.org/api/views/kbzx-7ehe",
+   "year": 2015,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2015",
+   "explanation": "Earliest date the incident could have occurred (From Date - To Date is the date range the incident could have occurred. If no range is used, then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "wbz8-pdv7",
+   "url": "https://data.kcmo.org/api/views/wbz8-pdv7",
+   "year": 2016,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2016",
+   "explanation": "Earliest date the incident could have occurred (From Date - To Date is the date range the incident could have occurred. If no range is used, then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "98is-shjt",
+   "url": "https://data.kcmo.org/api/views/98is-shjt",
+   "year": 2017,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2017",
+   "explanation": "Earliest date the incident could have occurred \n(From Date - To Date is the date range the incident could have occurred. If no range is used then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "dmjw-d28i",
+   "url": "https://data.kcmo.org/api/views/dmjw-d28i",
+   "year": 2018,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2018",
+   "explanation": "Earliest date the incident could have occurred.\n(From Date - To Date is the date range the incident could have occurred. If no range is used then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "pxaa-ahcm",
+   "url": "https://data.kcmo.org/api/views/pxaa-ahcm",
+   "year": 2019,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2019",
+   "explanation": "Earliest date the incident could have occurred.(From Date - To Date is the date range the incident could have occurred. If no range is used then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "vsgj-uufz",
+   "url": "https://data.kcmo.org/api/views/vsgj-uufz",
+   "year": 2020,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2020",
+   "explanation": "Earliest date the incident could have occurred.(From Date - To Date is the date range the incident could have occurred. If no range is used then the From Date is when the incident occurred and the From Time is the time the incident occurred)",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "w795-ffu6",
+   "url": "https://data.kcmo.org/api/views/w795-ffu6",
+   "year": 2021,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2021",
+   "explanation": "",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "x39y-7d3m",
+   "url": "https://data.kcmo.org/api/views/x39y-7d3m",
+   "year": 2022,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2022",
+   "explanation": "",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "bfyq-5nh6",
+   "url": "https://data.kcmo.org/api/views/bfyq-5nh6",
+   "year": 2023,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2023",
+   "explanation": "",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "isbe-v4d8",
+   "url": "https://data.kcmo.org/api/views/isbe-v4d8",
+   "year": 2024,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2024",
+   "explanation": "The earliest date the incident could have occurred",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "dmnp-9ajg",
+   "url": "https://data.kcmo.org/api/views/dmnp-9ajg",
+   "year": 2025,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2025",
+   "explanation": "The earliest date the incident could have occurred",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "kansascity",
+   "id": "f7wj-ckmw",
+   "url": "https://data.kcmo.org/api/views/f7wj-ckmw",
+   "year": 2026,
+   "date": "from_date",
+   "status": "column present",
+   "title": "KCPD Crime Data 2026",
+   "explanation": "The earliest date the incident could have occurred",
+   "label": "From_Date",
+   "note": "This is the most current information as of the date of upload. This provides the user the ability to view the most current crime information within Kansas City, Missouri. The displayed information is the most current information from t"
+  },
+  {
+   "db": "nola_crime",
+   "id": "s25y-s63t",
+   "url": "https://data.nola.gov/api/views/s25y-s63t",
+   "year": 2010,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2010",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "t596-ginn",
+   "url": "https://data.nola.gov/api/views/t596-ginn",
+   "year": 2011,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2011",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "x7yt-gfg9",
+   "url": "https://data.nola.gov/api/views/x7yt-gfg9",
+   "year": 2012,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2012",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "je4t-6qub",
+   "url": "https://data.nola.gov/api/views/je4t-6qub",
+   "year": 2013,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2013",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "6mst-xjhm",
+   "url": "https://data.nola.gov/api/views/6mst-xjhm",
+   "year": 2014,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2014",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "9ctg-u58a",
+   "url": "https://data.nola.gov/api/views/9ctg-u58a",
+   "year": 2015,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2015",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "4gc2-25he",
+   "url": "https://data.nola.gov/api/views/4gc2-25he",
+   "year": 2016,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2016",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "qtcu-97s9",
+   "url": "https://data.nola.gov/api/views/qtcu-97s9",
+   "year": 2017,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2017",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "3m97-9vtw",
+   "url": "https://data.nola.gov/api/views/3m97-9vtw",
+   "year": 2018,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2018",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "mm32-zkg7",
+   "url": "https://data.nola.gov/api/views/mm32-zkg7",
+   "year": 2019,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2019",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "hjbe-qzaz",
+   "url": "https://data.nola.gov/api/views/hjbe-qzaz",
+   "year": 2020,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2020",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "6pqh-bfxa",
+   "url": "https://data.nola.gov/api/views/6pqh-bfxa",
+   "year": 2021,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2021",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "9wdb-bznc",
+   "url": "https://data.nola.gov/api/views/9wdb-bznc",
+   "year": 2022,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2022",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "j3gz-62a2",
+   "url": "https://data.nola.gov/api/views/j3gz-62a2",
+   "year": 2023,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2023",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "c5iy-ew8n",
+   "url": "https://data.nola.gov/api/views/c5iy-ew8n",
+   "year": 2024,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2024",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "nola_crime",
+   "id": "agqi-9adb",
+   "url": "https://data.nola.gov/api/views/agqi-9adb",
+   "year": 2025,
+   "date": "occurred_date_time",
+   "status": "column present",
+   "title": "Electronic Police Report 2025",
+   "explanation": "",
+   "label": "Occurred_Date_Time",
+   "note": "All Police Reports filed by NOPD officers including incident and supplemental reports containing the item number, location, disposition, signal, charges, offender race, offender gender, offender age, victim age, victim gender, and vict"
+  },
+  {
+   "db": "dallas",
+   "id": "qv6i-rri7",
+   "url": "https://www.dallasopendata.com/api/views/qv6i-rri7",
+   "date": "date1",
+   "status": "column present",
+   "title": "Police Incidents",
+   "explanation": " The first date of the  date occurrence of the incident (Ex: incident occurred between 1/1/2016 and 1/2/2016)",
+   "label": "Date1 of Occurrence",
+   "note": " This dataset is published by the City of Dallas for research purposes only. The authoritative source for crime data is the  Crime Analytics Dashboard .   \n This dataset represents the Dallas Police Public Data - RMS Incidents beginnin"
+  },
+  {
+   "db": "oakland",
+   "id": "ppgh-7dqv",
+   "url": "https://data.oaklandca.gov/api/views/ppgh-7dqv",
+   "date": "datetime",
+   "status": "column present",
+   "title": "CrimeWatch Data",
+   "explanation": "",
+   "label": "DateTime",
+   "note": "A full dataset of CrimeWatch data.\n\nThe Oakland Police Department provides crime data to the public through the City of Oakland's Crime Watch web site. This site presents the data in a geographic format, which allows users of the infor"
+  },
+  {
+   "db": "chicago",
+   "id": "ijzp-q8t2",
+   "url": "https://data.cityofchicago.org/api/views/ijzp-q8t2",
+   "date": "date",
+   "status": "column present",
+   "title": "Crimes - 2001 to Present",
+   "explanation": "Date when the incident occurred. this is sometimes a best estimate. ",
+   "label": "Date",
+   "note": "This dataset reflects reported incidents of crime (with the exception of murders where data exists for each victim) that occurred in the City of Chicago from 2001 to present, minus the most recent seven days. Data is extracted from the"
+  },
+  {
+   "db": "nyc",
+   "id": "qgea-i56i",
+   "url": "https://data.cityofnewyork.us/api/views/qgea-i56i",
+   "date": "cmplnt_fr_dt",
+   "status": "column present",
+   "title": "NYPD Complaint Data Historic",
+   "explanation": "Exact date of occurrence for the reported event (or starting date of occurrence, if CMPLNT_TO_DT exists)",
+   "label": "CMPLNT_FR_DT",
+   "note": "This dataset includes all valid felony, misdemeanor, and violation crimes reported to the New York City Police Department (NYPD) from 2006 to the end of last year (2019). For additional details, please see the attached data dictionary "
+  },
+  {
+   "db": "nyc911",
+   "id": "d6zx-ckhd",
+   "url": "https://data.cityofnewyork.us/api/views/d6zx-ckhd",
+   "date": "incident_date",
+   "status": "column present",
+   "title": "NYPD Calls for Service (Historic)",
+   "explanation": "",
+   "label": "INCIDENT_DATE",
+   "note": "Calls for Service to NYPD's 911 system \nThis dataset documents entries  into the NYPD 911 system, ICAD.  The data is collected from the ICAD system which call takers and dispatchers use to communicate with callers and the NYPD.  Each r"
+  },
+  {
+   "db": "nycems",
+   "id": "76xm-jjuj",
+   "url": "https://data.cityofnewyork.us/api/views/76xm-jjuj",
+   "date": "incident_datetime",
+   "status": "column present",
+   "title": "EMS Incident Dispatch Data",
+   "explanation": "",
+   "label": "INCIDENT_DATETIME",
+   "note": "The EMS Incident Dispatch Data file contains data that is generated by the EMS Computer Aided Dispatch System. The data spans from the time the incident is created in the system to the time the incident is closed in the system.  It cov"
+  },
+  {
+   "db": "la",
+   "id": "63jg-8b9z",
+   "url": "https://data.lacity.org/api/views/63jg-8b9z",
+   "date": "date_occ",
+   "status": "column present",
+   "title": "Crime Data from 2010 to 2019",
+   "explanation": "MM/DD/YYYY",
+   "label": "DATE OCC",
+   "note": "******Notice: Transition to NIBRS-Compliant Crime Data Reporting\nThe Los Angeles Police Department (LAPD) has completed its transition from the legacy Records Management System, which reported crime and arrest data under Uniform Crime "
+  },
+  {
+   "db": "la2",
+   "id": "2nrs-mtv8",
+   "url": "https://data.lacity.org/api/views/2nrs-mtv8",
+   "date": "date_occ",
+   "status": "column present",
+   "title": "Crime Data from 2020 to 2024",
+   "explanation": "MM/DD/YYYY",
+   "label": "DATE OCC",
+   "note": "******Notice: Transition to NIBRS-Compliant Crime Data Reporting\nThe Los Angeles Police Department (LAPD) has completed its transition from the legacy Records Management System, which reported crime and arrest data under Uniform Crime "
+  },
+  {
+   "db": "sf",
+   "id": "tmnf-yvry",
+   "url": "https://data.sf.gov/api/views/tmnf-yvry",
+   "date": "date",
+   "status": "column present",
+   "title": "Police Department Incident Reports: Historical 2003 to May 2018",
+   "explanation": "",
+   "label": "Date",
+   "note": "For up to date data starting in 2018, please go to the new dataset at: https://data.sfgov.org/d/wg3w-h783\n\nAs of May 2018, the feed from the legacy mainframe CABLE was discontinued. It was extremely prone to issues and caused many dela"
+  }
+ ],
+ "readings": [
+  {
+   "db": "seattle",
+   "meaning": "Дата начала правонарушения; если отсутствует — дата начала события."
+  },
+  {
+   "db": "austin",
+   "meaning": "Дата совершения инцидента."
+  },
+  {
+   "db": "buffalo",
+   "meaning": "Дата и время преступного инцидента."
+  },
+  {
+   "db": "sf2018",
+   "meaning": "Дата совершения инцидента."
+  },
+  {
+   "db": "batonrouge",
+   "meaning": "Дата совершения преступления."
+  },
+  {
+   "db": "montgomery",
+   "meaning": "Дата и время начала периода происшествия."
+  },
+  {
+   "db": "seattle_fire",
+   "meaning": "Дата и время вызова."
+  },
+  {
+   "db": "seattle_911",
+   "meaning": "Время создания или первоначального получения события в системе CAD."
+  },
+  {
+   "db": "sf_fire",
+   "meaning": "Дата получения вызова центром диспетчеризации 911."
+  },
+  {
+   "db": "fdny",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "nyc_crash",
+   "meaning": "Дата дорожно-транспортного происшествия."
+  },
+  {
+   "db": "chicago_crash",
+   "meaning": "Дата и время аварии, внесённые составителем отчёта."
+  },
+  {
+   "db": "nola_911",
+   "meaning": "Время создания инцидента в системе CAD."
+  },
+  {
+   "db": "cincy_911",
+   "meaning": "Дата и/или время получения вызова."
+  },
+  {
+   "db": "cincinnati",
+   "meaning": "Дата и время совершения правонарушения."
+  },
+  {
+   "db": "cincy_crash",
+   "meaning": "Дата и/или время происшествия; может отличаться от даты подачи отчёта."
+  },
+  {
+   "db": "austin_crash",
+   "meaning": "Момент ДТП; время указано по центральному часовому поясу США."
+  },
+  {
+   "db": "mont_crash",
+   "meaning": "Дата и время ДТП."
+  },
+  {
+   "db": "br_crash",
+   "meaning": "Дата ДТП."
+  },
+  {
+   "db": "la_crash",
+   "meaning": "Указан только формат даты; описание не уточняет смысл поля."
+  },
+  {
+   "db": "mont_911",
+   "meaning": "Дата и время регистрации вызова инцидента."
+  },
+  {
+   "db": "princegeorges",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "norfolk",
+   "meaning": "Дата совершения инцидента."
+  },
+  {
+   "db": "cosprings",
+   "meaning": "Дата, когда правонарушение впервые началось."
+  },
+  {
+   "db": "lapd_911",
+   "meaning": "Указан только формат даты; описание не уточняет смысл поля."
+  },
+  {
+   "db": "kansascity",
+   "meaning": "Самая ранняя возможная дата инцидента; при диапазоне задаёт его начало."
+  },
+  {
+   "db": "nola_crime",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "dallas",
+   "meaning": "Первая дата совершения инцидента; возможен период из нескольких дат."
+  },
+  {
+   "db": "oakland",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "chicago",
+   "meaning": "Дата совершения инцидента; иногда указывается приблизительно."
+  },
+  {
+   "db": "nyc",
+   "meaning": "Точная дата события либо дата начала, если указана конечная дата."
+  },
+  {
+   "db": "nyc911",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "nycems",
+   "meaning": "Описание не уточняет смысл поля даты."
+  },
+  {
+   "db": "la",
+   "meaning": "Указан только формат даты; описание не уточняет смысл поля."
+  },
+  {
+   "db": "la2",
+   "meaning": "Указан только формат даты; описание не уточняет смысл поля."
+  },
+  {
+   "db": "sf",
+   "meaning": "Описание не уточняет смысл поля даты."
+  }
+ ]
+}

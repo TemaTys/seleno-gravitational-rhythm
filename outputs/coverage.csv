@@ -1,0 +1,43 @@
+db,collection,kind,tz,weather,country,unit,date_field,first,last,days,n,n_months_excluded
+chicago,core,crime,-6,chicago,US,Police case,date,2001-01-01,2025-12-31,8644,6878502,0
+la,core,crime,-8,la,US,Recorded offence,DATE OCC,2010-01-01,2022-12-31,4261,2456547,0
+nyc,core,crime,-5,nyc,US,"Complaint, earliest possible date",CMPLNT_FR_DT,2009-01-01,2022-12-31,4626,6198373,24
+philly,core,crime,-5,philly,US,Police dispatch,dispatch_date,2006-01-01,2025-12-31,6787,3306895,1
+sf,core,crime,-8,sf,US,"Historical offence, not a merged SF series",Date,2003-01-01,2017-12-31,5449,2018323,1
+nyc911,core,calls,-5,nyc,US,Filtered CAD events; distinct event ID per day,INCIDENT_DATE,2018-01-01,2025-12-31,2435,27283936,0
+nycems,core,calls,-5,nyc,US,Dispatch; final call type,INCIDENT_DATETIME,2005-01-01,2025-08-31,7061,26807460,0
+seattle,extra,crime,-8,seattle,US,"Previously downloaded daily category counts, not re-deduplicated",offense_date,2008-01-01,2025-12-31,6088,1393459,0
+austin,extra,crime,-6,austin,US,"Previously downloaded daily category counts, not re-deduplicated",occ_date,2003-01-01,2025-12-31,7914,2474907,0
+buffalo,extra,crime,-5,buffalo,US,"Previously downloaded daily category counts, not re-deduplicated",incident_datetime,2006-01-01,2025-12-31,6635,313042,6
+sf2018,extra,crime,-8,sf,US,"Previously downloaded daily category counts, not re-deduplicated",incident_date,2018-01-01,2025-12-31,2435,655430,0
+batonrouge,extra,crime,-6,batonrouge,US,"Previously downloaded daily category counts, not re-deduplicated",offense_date,2011-01-01,2020-02-29,3347,458624,0
+montgomery,extra,crime,-5,montgomery_md,US,"Previously downloaded daily category counts, not re-deduplicated",start_date,2017-01-01,2025-12-31,2800,385126,0
+seattle_fire,extra,calls,-8,seattle,US,"Previously downloaded daily category counts, not re-deduplicated",datetime,2004-01-01,2025-12-31,7549,1987879,0
+seattle_911,extra,calls,-8,seattle,US,"Previously downloaded daily category counts, not re-deduplicated",cad_event_original_time_queued,2010-01-01,2025-12-31,5357,6799605,0
+sf_fire,extra,calls,-8,sf,US,"Previously downloaded daily category counts, not re-deduplicated",call_date,2001-01-01,2025-12-31,8644,3071601,0
+fdny,extra,calls,-5,nyc,US,"Previously downloaded daily category counts, not re-deduplicated",incident_datetime,2005-01-01,2025-12-31,7183,11000848,0
+nyc_crash,extra,crash,-5,nyc,US,"Previously downloaded daily category counts, not re-deduplicated",crash_date,2013-01-01,2025-12-31,4261,1994780,0
+chicago_crash,extra,crash,-6,chicago,US,"Previously downloaded daily category counts, not re-deduplicated",crash_date,2018-01-01,2025-12-31,2435,752225,0
+nola_911,extra,calls,-6,neworleans,US,"Previously downloaded daily category counts, not re-deduplicated",timecreate,2014-01-01,2025-12-31,3896,2868065,0
+cincy_911,extra,calls,-5,cincinnati,US,"Previously downloaded daily category counts, not re-deduplicated",calldatetime,2020-01-01,2025-12-31,1705,914398,0
+cincinnati,extra,crime,-5,cincinnati,US,"Previously downloaded daily category counts, not re-deduplicated",eventdate,2020-01-01,2025-12-31,1705,118269,75
+cincy_crash,extra,crash,-5,cincinnati,US,"Previously downloaded daily category counts, not re-deduplicated",eventdate,2012-12-01,2025-12-31,4292,191532,11
+austin_crash,extra,crash,-6,austin,US,"Previously downloaded daily category counts, not re-deduplicated",crash_timestamp_ct,2010-01-01,2025-12-31,5357,210676,0
+mont_crash,extra,crash,-5,montgomery_md,US,"Previously downloaded daily category counts, not re-deduplicated",crash_date_time,2015-01-01,2025-12-31,3531,108196,0
+br_crash,extra,crash,-6,batonrouge,US,"Previously downloaded daily category counts, not re-deduplicated",crash_date,2010-02-01,2020-02-29,3620,164738,3
+la_crash,extra,crash,-8,la,US,"Previously downloaded daily category counts, not re-deduplicated",date_occ,2010-01-01,2024-12-31,4992,575827,0
+mont_911,extra,calls,-5,montgomery_md,US,"Previously downloaded daily category counts, not re-deduplicated",start_time,2017-05-01,2025-12-31,2680,1326195,1
+princegeorges,extra,crime,-5,pg_md,US,"Previously downloaded daily category counts, not re-deduplicated",date,2017-03-01,2025-12-31,2680,115981,3
+norfolk,extra,crime,-5,norfolk,US,"Previously downloaded daily category counts, not re-deduplicated",date_occu,2022-01-01,2025-12-31,1461,81469,0
+cosprings,extra,crime,-7,cosprings,US,"Previously downloaded daily category counts, not re-deduplicated",occurredfromdate,2016-01-01,2025-12-31,3166,424838,72
+lapd_911,extra,calls,-8,la,US,"Previously downloaded daily category counts, not re-deduplicated",dispatch_date,2010-01-01,2025-12-31,5326,11599749,1
+kansascity,extra,crime,-6,kansascity,US,"Previously downloaded daily category counts, not re-deduplicated",from_date,2015-01-01,2025-12-31,3379,501187,17
+nola_crime,extra,crime,-6,neworleans,US,"Previously downloaded daily category counts, not re-deduplicated",occurred_date_time,2010-01-01,2025-10-31,5206,840718,4
+dallas,extra,crime,-6,dallas,US,"Previously downloaded daily category counts, not re-deduplicated",date1,2017-01-01,2025-12-31,2800,856015,24
+oakland,extra,crime,-8,sf,US,"Previously downloaded daily category counts, not re-deduplicated",datetime,2012-01-01,2025-12-31,4627,771915,0
+toronto,external,crime,-5,,CA,"CSI rows by OCC_YEAR + OCC_DOY; no report-date filter in query, archive defined by reports; ALL limited to five CSI, not H7a.",OCC_YEAR + OCC_DOY,2014-01-01,2025-12-31,3896,419464,0
+boston,external,crime,-5,,US,Incident number x OCCURRED_ON_DATE x offense code; local date and HOUR exactly as recorded,OCCURRED_ON_DATE,2016-01-01,2025-12-31,3135,743424,1
+sandiego,external,crime,-8,,US,"nibrs_uniq / occured_on, not approved_on",occured_on,2021-07-01,2025-12-31,1645,363477,0
+sd_fire,external,calls,-8,,US,"published rows by date_response; no call ID in public file, no inferred deduplication",date_response,2021-07-01,2025-11-30,1490,751946,5
+france,external,crash,1,,FR,"metropolitan BAAC collision, Num_Acc or Accident_Id; lum=1/5/(3,4), agg=2/1; yr,month,day are local",an + mois + jour,2005-01-01,2025-12-31,7183,1229910,0
+britain,external,crash,0,,GB,"STATS19 collision_index; local date; light=1/4/(5,6); urban_or_rural_area=1/2",date,1979-01-01,2025-12-31,16680,8998704,0

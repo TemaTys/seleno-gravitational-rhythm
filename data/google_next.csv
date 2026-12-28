@@ -1,0 +1,9 @@
+keyword,question,primary_contrast,role,region,downloaded
+intrusive thoughts,Непроизвольное возвращение нежелательной мысли,PRE_Q,состояние,US-NY,0
+racing thoughts,Вечернее возбуждение в конце цикла,DvsGaps,состояние,US-NY,0
+rumination,Повторное обдумывание перед четвертями,PRE_Q,состояние,US-NY,0
+daytime sleepiness,Сонливость днём независимо от засыпания,PRE_Q,состояние,US-NY,0
+anhedonia,Снижение интереса в отличие от недостатка сил,PRE_Q,состояние,US-NY,0
+procrastination,Откладывание начала действия,PRE_Q,поведение,US-NY,0
+new moon meditation,Практика с явной привязкой к новолунию,W2,календарный контроль,US-NY,0
+full moon meditation,Практика с явной привязкой к полнолунию,W8,календарный контроль,US-NY,0

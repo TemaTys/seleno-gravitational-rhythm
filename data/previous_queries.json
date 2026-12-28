@@ -1,0 +1,752 @@
+{
+ "seattle": {
+  "dom": "data.seattle.gov",
+  "id": "tazs-3rd5",
+  "date": "offense_date",
+  "cat": "offense_sub_category",
+  "y0": 2008,
+  "tz": -8,
+  "weather": "seattle",
+  "kind": "crime"
+ },
+ "austin": {
+  "dom": "data.austintexas.gov",
+  "id": "fdj4-gpfu",
+  "date": "occ_date",
+  "cat": "crime_type",
+  "y0": 2003,
+  "tz": -6,
+  "weather": "austin",
+  "kind": "crime"
+ },
+ "buffalo": {
+  "dom": "data.buffalony.gov",
+  "id": "d6g9-xbgu",
+  "date": "incident_datetime",
+  "cat": "parent_incident_type",
+  "y0": 2006,
+  "tz": -5,
+  "weather": "buffalo",
+  "kind": "crime"
+ },
+ "sf2018": {
+  "dom": "data.sf.gov",
+  "id": "wg3w-h783",
+  "date": "incident_date",
+  "cat": "incident_category",
+  "y0": 2018,
+  "tz": -8,
+  "weather": "sf",
+  "kind": "crime",
+  "where": "report_type_description not like '%Supplement%'"
+ },
+ "batonrouge": {
+  "dom": "data.brla.gov",
+  "id": "fabb-cnnu",
+  "date": "offense_date",
+  "cat": "crime",
+  "y0": 2011,
+  "y1": 2020,
+  "tz": -6,
+  "weather": "batonrouge",
+  "kind": "crime"
+ },
+ "montgomery": {
+  "dom": "data.montgomerycountymd.gov",
+  "id": "icn6-v9z3",
+  "date": "start_date",
+  "cat": "crimename2",
+  "y0": 2017,
+  "tz": -5,
+  "weather": "montgomery_md",
+  "kind": "crime"
+ },
+ "seattle_fire": {
+  "dom": "data.seattle.gov",
+  "id": "kzjm-xkqj",
+  "date": "datetime",
+  "cat": "type",
+  "y0": 2004,
+  "tz": -8,
+  "weather": "seattle",
+  "kind": "calls"
+ },
+ "seattle_911": {
+  "dom": "data.seattle.gov",
+  "id": "33kz-ixgy",
+  "date": "cad_event_original_time_queued",
+  "cat": "call_type",
+  "y0": 2010,
+  "tz": -8,
+  "weather": "seattle",
+  "kind": "calls"
+ },
+ "sf_fire": {
+  "dom": "data.sf.gov",
+  "id": "nuek-vuh3",
+  "date": "call_date",
+  "cat": "call_type",
+  "y0": 2001,
+  "tz": -8,
+  "weather": "sf",
+  "kind": "calls",
+  "count": "count(distinct call_number)"
+ },
+ "fdny": {
+  "dom": "data.cityofnewyork.us",
+  "id": "8m42-w767",
+  "date": "incident_datetime",
+  "cat": "incident_classification_group",
+  "y0": 2005,
+  "tz": -5,
+  "weather": "nyc",
+  "kind": "calls"
+ },
+ "nyc_crash": {
+  "dom": "data.cityofnewyork.us",
+  "id": "h9gi-nx95",
+  "date": "crash_date",
+  "cat": "case(number_of_persons_injured > 0, 'INJURY', true, 'NO_INJURY')",
+  "y0": 2013,
+  "tz": -5,
+  "weather": "nyc",
+  "kind": "crash"
+ },
+ "chicago_crash": {
+  "dom": "data.cityofchicago.org",
+  "id": "85ca-t3if",
+  "date": "crash_date",
+  "cat": "case(injuries_total > 0, 'INJURY', true, 'NO_INJURY')",
+  "y0": 2018,
+  "tz": -6,
+  "weather": "chicago",
+  "kind": "crash"
+ },
+ "nola_911": {
+  "dom": "data.nola.gov",
+  "date": "timecreate",
+  "cat": "typetext",
+  "tz": -6,
+  "weather": "neworleans",
+  "kind": "calls",
+  "segs": [
+   {
+    "id": "jsyu-nz5r",
+    "years": [
+     2014
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "w68y-xmk6",
+    "years": [
+     2015
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "wgrp-d3ma",
+    "years": [
+     2016
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "bqmt-f3jk",
+    "years": [
+     2017
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "9san-ivhk",
+    "years": [
+     2018
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "qf6q-pp4b",
+    "years": [
+     2019
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "hp7u-i9hf",
+    "years": [
+     2020
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "3pha-hum9",
+    "years": [
+     2021
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "nci8-thrr",
+    "years": [
+     2022
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "pc5d-tvaw",
+    "years": [
+     2023
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "2zcj-b6ts",
+    "years": [
+     2024
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "4xwx-sfte",
+    "years": [
+     2025
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   },
+   {
+    "id": "es9j-6y5d",
+    "years": [
+     2026
+    ],
+    "whole": true,
+    "where": "selfinitiated = 'N'"
+   }
+  ]
+ },
+ "cincy_911": {
+  "dom": "data.cincinnati-oh.gov",
+  "id": "y8vb-stgi",
+  "date": "calldatetime",
+  "cat": "problemtypedescription",
+  "y0": 2020,
+  "tz": -5,
+  "weather": "cincinnati",
+  "kind": "calls",
+  "where": "responsetype != 'Self-Initiated'"
+ },
+ "cincinnati": {
+  "dom": "data.cincinnati-oh.gov",
+  "id": "t9kw-3jfx",
+  "date": "eventdate",
+  "cat": "starscategory",
+  "y0": 2010,
+  "tz": -5,
+  "weather": "cincinnati",
+  "kind": "crime"
+ },
+ "cincy_crash": {
+  "dom": "data.cincinnati-oh.gov",
+  "id": "7iz8-ecuw",
+  "date": "eventdate",
+  "cat": "case(crashseverity = 'Property Damage Only', 'NO_INJURY', true, 'INJURY')",
+  "y0": 2012,
+  "tz": -5,
+  "weather": "cincinnati",
+  "kind": "crash",
+  "count": "count(distinct reportnumber)"
+ },
+ "austin_crash": {
+  "dom": "data.austintexas.gov",
+  "id": "y2wy-tgr5",
+  "date": "crash_timestamp_ct",
+  "cat": "case(tot_injry_cnt > 0 or death_cnt > 0, 'INJURY', true, 'NO_INJURY')",
+  "y0": 2010,
+  "tz": -6,
+  "weather": "austin",
+  "kind": "crash"
+ },
+ "mont_crash": {
+  "dom": "data.montgomerycountymd.gov",
+  "id": "bhju-22kf",
+  "date": "crash_date_time",
+  "cat": "case(acrs_report_type = 'Property Damage Crash', 'NO_INJURY', true, 'INJURY')",
+  "y0": 2015,
+  "tz": -5,
+  "weather": "montgomery_md",
+  "kind": "crash"
+ },
+ "br_crash": {
+  "dom": "data.brla.gov",
+  "id": "2tu5-7kif",
+  "date": "crash_date",
+  "cat": "case(injury = 'X', 'INJURY', true, 'NO_INJURY')",
+  "y0": 2010,
+  "y1": 2020,
+  "tz": -6,
+  "weather": "batonrouge",
+  "kind": "crash"
+ },
+ "la_crash": {
+  "dom": "data.lacity.org",
+  "id": "d5tf-ez2w",
+  "date": "date_occ",
+  "cat": "crm_cd_desc",
+  "y0": 2010,
+  "y1": 2024,
+  "tz": -8,
+  "weather": "la",
+  "kind": "crash"
+ },
+ "mont_911": {
+  "dom": "data.montgomerycountymd.gov",
+  "id": "98cc-bc7d",
+  "date": "start_time",
+  "cat": "initial_type",
+  "y0": 2017,
+  "tz": -5,
+  "weather": "montgomery_md",
+  "kind": "calls"
+ },
+ "princegeorges": {
+  "dom": "data.princegeorgescountymd.gov",
+  "date": "date",
+  "cat": "clearance_code_inc_type",
+  "tz": -5,
+  "weather": "pg_md",
+  "kind": "crime",
+  "segs": [
+   {
+    "id": "wb4e-w4nf",
+    "years": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "where": "date < '2023-07-01T00:00:00'"
+   },
+   {
+    "id": "xjru-idbe",
+    "years": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "where": "date >= '2023-07-01T00:00:00'"
+   }
+  ]
+ },
+ "norfolk": {
+  "dom": "data.norfolk.gov",
+  "id": "r7bn-2egr",
+  "date": "date_occu",
+  "cat": "offense",
+  "y0": 2022,
+  "tz": -5,
+  "weather": "norfolk",
+  "kind": "crime"
+ },
+ "cosprings": {
+  "dom": "policedata.coloradosprings.gov",
+  "id": "bc88-hemr",
+  "date": "occurredfromdate",
+  "cat": "crimecodedescription",
+  "y0": 2010,
+  "tz": -7,
+  "weather": "cosprings",
+  "kind": "crime"
+ },
+ "lapd_911": {
+  "dom": "data.lacity.org",
+  "date": "dispatch_date",
+  "cat": "call_type_text",
+  "tz": -8,
+  "weather": "la",
+  "kind": "calls",
+  "segs": [
+   {
+    "id": "iy4q-t9vr",
+    "years": [
+     2010
+    ]
+   },
+   {
+    "id": "4tmc-7r6g",
+    "years": [
+     2011
+    ],
+    "cat": "call_type_description"
+   },
+   {
+    "id": "i7pm-cnmm",
+    "years": [
+     2012
+    ],
+    "cat": "call_type_description"
+   },
+   {
+    "id": "urhh-yf63",
+    "years": [
+     2013
+    ],
+    "cat": "call_type_description"
+   },
+   {
+    "id": "mgue-vbsx",
+    "years": [
+     2014
+    ]
+   },
+   {
+    "id": "tss8-455b",
+    "years": [
+     2015
+    ]
+   },
+   {
+    "id": "xwgr-xw5q",
+    "years": [
+     2016
+    ]
+   },
+   {
+    "id": "ryvm-a59m",
+    "years": [
+     2017
+    ],
+    "cat": "call_type_description"
+   },
+   {
+    "id": "nayp-w2tw",
+    "years": [
+     2018
+    ]
+   },
+   {
+    "id": "r4ka-x5je",
+    "years": [
+     2019
+    ]
+   },
+   {
+    "id": "84iq-i2r6",
+    "years": [
+     2020
+    ]
+   },
+   {
+    "id": "cibt-wiru",
+    "years": [
+     2021
+    ]
+   },
+   {
+    "id": "u6ri-98iw",
+    "years": [
+     2022
+    ]
+   },
+   {
+    "id": "uq7m-rynj",
+    "years": [
+     2023
+    ]
+   },
+   {
+    "id": "xjgu-z4ju",
+    "years": [
+     2024,
+     2025,
+     2026
+    ]
+   }
+  ]
+ },
+ "kansascity": {
+  "dom": "data.kcmo.org",
+  "date": "from_date",
+  "cat": "description",
+  "tz": -6,
+  "weather": "kansascity",
+  "kind": "crime",
+  "count": "count(distinct report_no)",
+  "segs": [
+   {
+    "id": "kbzx-7ehe",
+    "years": [
+     2015
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "wbz8-pdv7",
+    "years": [
+     2016
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "98is-shjt",
+    "years": [
+     2017
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "dmjw-d28i",
+    "years": [
+     2018
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "pxaa-ahcm",
+    "years": [
+     2019
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "vsgj-uufz",
+    "years": [
+     2020
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "w795-ffu6",
+    "years": [
+     2021
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "x39y-7d3m",
+    "years": [
+     2022
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "bfyq-5nh6",
+    "years": [
+     2023
+    ],
+    "whole": true,
+    "span": true,
+    "count": "count(distinct report)"
+   },
+   {
+    "id": "isbe-v4d8",
+    "years": [
+     2024
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "dmnp-9ajg",
+    "years": [
+     2025
+    ],
+    "whole": true,
+    "span": true,
+    "count": "count(distinct report)"
+   },
+   {
+    "id": "f7wj-ckmw",
+    "years": [
+     2026
+    ],
+    "whole": true,
+    "span": true,
+    "count": "count(distinct report)"
+   }
+  ]
+ },
+ "nola_crime": {
+  "dom": "data.nola.gov",
+  "date": "occurred_date_time",
+  "cat": "signal_description",
+  "tz": -6,
+  "weather": "neworleans",
+  "kind": "crime",
+  "count": "count(distinct item_number)",
+  "segs": [
+   {
+    "id": "s25y-s63t",
+    "years": [
+     2010
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "t596-ginn",
+    "years": [
+     2011
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "x7yt-gfg9",
+    "years": [
+     2012
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "je4t-6qub",
+    "years": [
+     2013
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "6mst-xjhm",
+    "years": [
+     2014
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "9ctg-u58a",
+    "years": [
+     2015
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "4gc2-25he",
+    "years": [
+     2016
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "qtcu-97s9",
+    "years": [
+     2017
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "3m97-9vtw",
+    "years": [
+     2018
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "mm32-zkg7",
+    "years": [
+     2019
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "hjbe-qzaz",
+    "years": [
+     2020
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "6pqh-bfxa",
+    "years": [
+     2021
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "9wdb-bznc",
+    "years": [
+     2022
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "j3gz-62a2",
+    "years": [
+     2023
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "c5iy-ew8n",
+    "years": [
+     2024
+    ],
+    "whole": true,
+    "span": true
+   },
+   {
+    "id": "agqi-9adb",
+    "years": [
+     2025
+    ],
+    "whole": true,
+    "span": true
+   }
+  ]
+ },
+ "dallas": {
+  "dom": "www.dallasopendata.com",
+  "id": "qv6i-rri7",
+  "date": "date1",
+  "cat": "nibrs_crime_category",
+  "y0": 2015,
+  "tz": -6,
+  "weather": "dallas",
+  "kind": "crime",
+  "count": "count(distinct incidentnum)"
+ },
+ "oakland": {
+  "dom": "data.oaklandca.gov",
+  "id": "ppgh-7dqv",
+  "date": "datetime",
+  "cat": "crimetype",
+  "y0": 2012,
+  "tz": -8,
+  "weather": "sf",
+  "kind": "crime"
+ }
+}
